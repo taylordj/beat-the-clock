@@ -1,0 +1,348 @@
+/* The big-screen display (index.html). Landscape only: everything sits in #stage, which is laid out
+   1100px wide and scaled to fit the screen (js/util.js fitStage; base.css centres it). */
+
+#stage{ width:1100px; padding:8px 18px; }
+#app.shake{ animation:appShake .5s ease; }
+@keyframes appShake{
+  0%{transform:translate(0,0);} 15%{transform:translate(-8px,2px);} 30%{transform:translate(7px,-2px);}
+  45%{transform:translate(-6px,2px);} 60%{transform:translate(5px,-1px);} 75%{transform:translate(-3px,1px);}
+  100%{transform:translate(0,0);}
+}
+
+/* ---------- top bar ---------- */
+.topbar{ display:flex; align-items:center; justify-content:flex-end; gap:10px; padding:2px 2px 10px; }
+.icon-btn{
+  width:38px; height:38px; display:flex; align-items:center; justify-content:center;
+  background:var(--panel); border:1px solid var(--line); border-radius:10px; color:var(--text); font-size:1rem;
+  transition:border-color .15s ease, transform .1s ease;
+}
+.icon-btn:active{ transform:scale(0.94); }
+
+/* remote-control status chip: dot + room code (its shape is in base.css) */
+.rc-chip{ height:38px; background:var(--panel); transition:border-color .15s ease; }
+
+/* ---------- title (setup and game screens) ---------- */
+/* the shimmering gold title, here and on the splash */
+.shimmer-title{
+  margin:0; font-family:var(--font-display); letter-spacing:0.03em; line-height:0.95;
+  background:linear-gradient(120deg, var(--text) 0%, var(--gold) 30%, var(--text) 60%, var(--gold) 90%);
+  background-size:200% 100%;
+  -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;
+  animation:titleShimmer 3.4s ease-in-out infinite;
+}
+@keyframes titleShimmer{ 0%{background-position:0% 50%;} 50%{background-position:100% 50%;} 100%{background-position:0% 50%;} }
+.hero{ text-align:center; padding:0 0 12px; }
+.hero h1{ font-size:4rem; }
+.hero p{ margin:10px 0 0; color:var(--muted); font-size:0.95rem; font-weight:500; }
+
+.screen{ display:flex; flex-direction:column; animation:fadeIn .35s ease; }
+.card{ background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:22px; box-shadow:var(--shadow); }
+
+/* ---------- setup ---------- */
+.setup-card{ width:100%; max-width:860px; margin:8px auto 0; }
+/* the boxes on the big screen keep their size (base.css makes boxes 16px, for phones) */
+.setup-card > .row input, .adjust-panel input{ font-size:0.95rem; }
+/* The list is a fixed-size window, so adding or removing players never changes the screen's size
+   (and so never rescales everything). Extra players scroll inside it. */
+.setup-list{
+  display:grid; grid-template-columns:1fr 1fr; grid-auto-rows:min-content; align-content:start; gap:8px;
+  height:calc(5 * 64px - 8px); margin:14px 0;
+  overflow-y:auto; scrollbar-width:none; overscroll-behavior:contain;
+}
+.setup-list::-webkit-scrollbar{ display:none; }
+.setup-list.more{
+  -webkit-mask-image:linear-gradient(to bottom, #000 calc(100% - 30px), transparent);
+          mask-image:linear-gradient(to bottom, #000 calc(100% - 30px), transparent);
+}
+.setup-list .plist-row{ height:56px; gap:8px; padding:0 10px; }
+.setup-list input{ padding:9px 11px; font-size:0.9rem; }
+.setup-list .secs-box{ flex:0 0 92px; }
+.setup-list .plist-secs{ padding-left:6px; }
+.setup-list .plist-btn{ flex:0 0 30px; width:30px; height:30px; border-radius:8px; font-size:0.85rem; }
+.count-note{ font-size:0.78rem; color:var(--muted); }
+.setup-sort-btn{ margin-top:12px; padding:9px 14px; font-size:0.82rem; }
+.start-game-btn{ margin-top:22px; }
+
+/* ---------- game: two columns (stage + controls | leaderboard) ---------- */
+.game-cols, .result-cols{
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); column-gap:26px; align-items:start;
+}
+
+/* the player on the clock */
+.stage-head{
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+  height:120px; margin:16px 0 18px; padding:16px 22px;
+  background:var(--panel); border:1px solid rgba(62,198,224,0.35); border-radius:var(--radius);
+  box-shadow:0 0 0 3px rgba(62,198,224,0.12), var(--shadow);
+  animation:stageGlow 2.2s ease-in-out infinite;
+}
+@keyframes stageGlow{
+  0%,100%{ box-shadow:0 0 0 3px rgba(62,198,224,0.12), var(--shadow); }
+  50%{ box-shadow:0 0 0 7px rgba(62,198,224,0.24), var(--shadow); }
+}
+.stage-left{ text-align:left; min-width:0; }
+.eyebrow{ font-size:0.76rem; font-weight:800; letter-spacing:0.18em; text-transform:uppercase; color:var(--teal); }
+.stage-head h2{
+  margin:4px 0 0; max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+  font-family:var(--font-display); font-size:2.4rem; font-weight:800; letter-spacing:0.02em; color:#fff;
+  text-shadow:0 1px 3px rgba(0,0,0,0.6); -webkit-text-stroke:0.4px rgba(255,255,255,0.5);
+}
+.stage-clock{ flex:0 0 auto; text-align:right; }
+.stage-clock.correct-flash{ animation:correctFlash .4s ease; }
+
+.clock-digits{
+  font-family:var(--font-mono); font-weight:700; font-size:3.5rem; letter-spacing:0.02em; line-height:1;
+  font-variant-numeric:tabular-nums; color:var(--teal);
+}
+.clock-digits.low{ animation:pulse 1s infinite; }
+.clock-digits.critical{ color:var(--red); animation:criticalClockPulse .5s infinite; }
+@keyframes pulse{ 0%,100%{transform:scale(1);} 50%{transform:scale(1.045);} }
+@keyframes criticalClockPulse{ 0%,100%{transform:scale(1);} 50%{transform:scale(1.09);} }
+@keyframes correctFlash{
+  0%{ box-shadow:0 0 0 0 rgba(62,198,224,0); }
+  30%{ box-shadow:0 0 0 10px rgba(62,198,224,0.32); }
+  100%{ box-shadow:0 0 0 0 rgba(62,198,224,0); }
+}
+
+/* the final: the last two players side by side, same height as the single-player header */
+.duel-wrap{ position:relative; margin:16px 0 18px; }
+.duel-title{
+  position:absolute; top:-14px; left:50%; z-index:3; transform:translateX(-50%); pointer-events:none;
+  padding:7px 18px 6px; border-radius:999px; white-space:nowrap; line-height:1;
+  font-family:var(--font-display); font-size:0.95rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold);
+  background:linear-gradient(180deg, #2b230d, #15120a); border:1px solid var(--gold);
+  animation:finalGlow 2s ease-in-out infinite;
+}
+@keyframes finalGlow{
+  0%,100%{ box-shadow:0 0 8px rgba(231,183,64,0.25), 0 3px 10px rgba(0,0,0,0.55); }
+  50%{ box-shadow:0 0 20px rgba(231,183,64,0.55), 0 3px 10px rgba(0,0,0,0.55); }
+}
+.duel-head{
+  position:relative; display:flex; align-items:stretch; height:120px; overflow:hidden;
+  border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow);
+}
+.duel-side{
+  position:relative; flex:1 1 0; min-width:0; padding:18px 14px 10px; text-align:center;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  background:var(--panel); transition:background .25s ease, box-shadow .25s ease;
+}
+.duel-side.active{
+  background:linear-gradient(180deg, var(--teal-soft), transparent 70%), var(--panel);
+  box-shadow:inset 0 0 0 2px var(--teal), inset 0 0 30px rgba(62,198,224,0.25);
+  animation:duelGlow 1.8s ease-in-out infinite;
+}
+@keyframes duelGlow{
+  0%,100%{ box-shadow:inset 0 0 0 2px var(--teal), inset 0 0 30px rgba(62,198,224,0.2); }
+  50%{ box-shadow:inset 0 0 0 3px var(--teal), inset 0 0 44px rgba(62,198,224,0.4); }
+}
+.duel-side.out{ opacity:0.4; }
+.duel-name{
+  max-width:100%; margin-bottom:2px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+  font-family:var(--font-display); font-size:1.5rem; letter-spacing:0.02em; color:#fff; text-shadow:0 1px 3px rgba(0,0,0,0.6);
+}
+.duel-clock{
+  font-family:var(--font-mono); font-weight:700; font-size:3.5rem; line-height:1;
+  font-variant-numeric:tabular-nums; color:var(--text);
+}
+.duel-side.active .duel-name, .duel-side.active .duel-clock{ color:var(--teal); }
+.duel-side .duel-clock.low{ color:var(--gold); }
+.duel-side .duel-clock.critical{ color:var(--red); animation:criticalClockPulse .5s infinite; }
+.duel-side .duel-clock.correct-flash{ animation:correctFlash .4s ease; border-radius:12px; }
+
+/* a paused clock fades in and out (and stays faded when the device asks for less motion) */
+.clock-digits.paused, .duel-side .duel-clock.paused{ opacity:0.45; animation:pausedBlink 1.4s ease-in-out infinite; }
+@keyframes pausedBlink{ 0%,100%{ opacity:1; } 50%{ opacity:0.25; } }
+.duel-vs{
+  flex:0 0 auto; align-self:center; padding:0 4px;
+  font-family:var(--font-display); font-size:1.3rem; color:var(--muted); background:var(--bg);
+}
+
+/* The controls that come and go are stacked in one grid cell and hidden with visibility (not removed),
+   so the zone never changes size and nothing on the big screen moves. */
+.ctrl-zone{ display:grid; }
+.zone-run, .zone-over{ grid-area:1 / 1; min-width:0; pointer-events:none; }
+.zone-run > *, .zone-over > *{ pointer-events:auto; }
+.ctrl-row{ display:grid; justify-content:center; justify-items:center; margin-top:10px; }
+.ctrl-row > .btn{ grid-area:1 / 1; }   /* Start Clock and Pause share one spot */
+.answer-row{ display:flex; gap:14px; margin-top:20px; }
+.answer-row .btn{ flex:1; padding:20px; font-size:1.05rem; border-radius:14px; }
+.answer-row .undo-btn{ flex:0 0 auto; padding:20px 22px; font-size:0.9rem; }
+.game-hint{ margin-top:12px; font-size:0.76rem; color:var(--muted); text-align:center; }
+
+.timeup-banner{
+  display:flex; align-items:center; justify-content:center; min-height:6rem; margin-top:16px; padding:18px;
+  text-align:center; font-weight:700; background:var(--red-soft); border:1px solid var(--red); border-radius:12px;
+}
+.timeup-banner.flash{ animation:bannerFlash .55s ease; }
+@keyframes bannerFlash{
+  0%{ box-shadow:0 0 0 0 rgba(216,67,75,0); transform:scale(1) translateX(0); }
+  20%{ box-shadow:0 0 0 12px rgba(216,67,75,0.3); transform:scale(1.02) translateX(-7px); }
+  40%{ transform:scale(1.02) translateX(6px); }
+  60%{ transform:scale(1.015) translateX(-4px); }
+  80%{ transform:scale(1.01) translateX(3px); }
+  100%{ box-shadow:0 0 0 0 rgba(216,67,75,0); transform:scale(1) translateX(0); }
+}
+.footer-actions{ display:flex; justify-content:center; margin-top:26px; }
+
+/* host controls between turns */
+.admin-wrap{ margin-top:16px; text-align:center; }
+.admin-toggle{
+  display:inline-flex; align-items:center; gap:7px; padding:7px 14px;
+  background:transparent; border:1px solid var(--line); border-radius:999px; color:var(--muted);
+  font-family:var(--font-body); font-weight:600; font-size:0.78rem;
+  transition:border-color .15s ease, color .15s ease, background .15s ease;
+}
+.admin-toggle.open{ border-color:var(--teal); color:var(--teal); background:var(--teal-soft); }
+.admin-toggle-icon{ font-size:0.95rem; line-height:1; transition:transform .2s ease; }
+.admin-toggle.open .admin-toggle-icon{ transform:rotate(90deg); }
+.adjust-panel{
+  display:flex; align-items:stretch; gap:16px; margin-top:12px; padding:16px; text-align:left;
+  background:var(--panel-2); border:1px solid var(--line); border-radius:12px;
+}
+.adjust-half{ flex:1 1 0; min-width:0; text-align:center; }
+.adjust-half .row{ justify-content:center; }
+.adjust-half input[type=number]{ max-width:110px; text-align:center; }
+.adjust-divider{ flex:0 0 auto; width:1px; background:var(--line); }
+.adjust-note{ margin-top:8px; font-size:0.7rem; color:var(--muted); }
+
+/* ---------- leaderboard: rows slide to their place (js sets --rank on each row) ---------- */
+.leaderboard{ --lb-step:62px; position:relative; height:calc(var(--rows, 0) * var(--lb-step) - 8px); }
+.lb-row{
+  position:absolute; left:0; right:0; top:0; height:54px; padding:0 14px;
+  display:flex; align-items:center; gap:8px;
+  background:var(--panel); border:1px solid var(--line); border-radius:10px;
+  transform:translateY(calc(var(--rank, 0) * var(--lb-step)));
+  transition:transform .45s cubic-bezier(.22,.9,.32,1), border-color .2s ease, box-shadow .2s ease, opacity .2s ease;
+}
+.lb-row.active{ border-color:var(--teal); box-shadow:0 0 0 3px var(--teal-soft); }
+.lb-row.out{ opacity:0.42; }
+.lb-rank{ min-width:24px; font-family:var(--font-display); font-size:1.05rem; color:var(--muted); }
+.lb-name{ flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:700; font-size:0.9rem; }
+.lb-tag{
+  flex:0 0 auto; min-width:44px; padding:3px 7px; border-radius:999px; text-align:center;
+  font-size:0.6rem; font-weight:800; letter-spacing:0.08em; text-transform:uppercase;
+}
+.lb-tag.now{ background:var(--teal-soft); color:var(--teal); }
+.lb-tag.next{ background:var(--gold-soft); color:var(--gold); }
+.lb-tag.upcoming{ background:var(--panel-2); color:var(--muted); border:1px solid var(--line); }
+.lb-correct{ min-width:30px; text-align:right; font-size:0.68rem; color:var(--muted); }
+.lb-time{
+  min-width:96px; text-align:right; font-family:var(--font-mono); font-size:1.7rem; font-weight:800;
+  font-variant-numeric:tabular-nums; color:var(--text);
+}
+.lb-row.active .lb-rank, .lb-row.active .lb-time{ color:var(--teal); }
+.lb-row.out .lb-time, .lb-row .lb-time.critical{ color:var(--red); }
+
+/* ---------- result ---------- */
+.result-banner{
+  margin-top:10px; padding:40px 24px; text-align:center; border-radius:var(--radius);
+  border:1px solid var(--gold); background:linear-gradient(180deg, var(--gold-soft), transparent 70%), var(--panel);
+  animation:celebratePulse 1.6s ease-in-out infinite;
+}
+@keyframes celebratePulse{
+  0%,100%{ box-shadow:0 0 0 0 rgba(231,183,64,0); }
+  50%{ box-shadow:0 0 26px 6px rgba(231,183,64,0.35); }
+}
+.result-title{ font-family:var(--font-display); font-size:2.7rem; letter-spacing:0.02em; color:var(--gold); }
+.result-sub{ margin-top:6px; color:var(--muted); font-size:0.95rem; }
+
+.stats-grid{ display:grid; grid-template-columns:repeat(2, 1fr); gap:12px; margin-top:22px; }
+.stat-card{
+  padding:16px; text-align:center; border-radius:14px; border:1px solid rgba(231,183,64,0.3);
+  background:linear-gradient(180deg, var(--gold-soft), transparent 75%), var(--panel);
+}
+.stat-icon{ font-size:1.5rem; }
+.stat-label{ margin-top:6px; font-size:0.68rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); font-weight:800; }
+.stat-value{ margin-top:4px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-family:var(--font-display); font-size:1.5rem; color:var(--gold); }
+.stat-detail{ margin-top:2px; font-family:var(--font-mono); font-size:0.72rem; color:var(--muted); }
+
+.rank-list{ display:flex; flex-direction:column; gap:8px; margin-top:10px; }
+.rank-row{
+  display:grid; grid-template-columns:auto minmax(0, 1fr) 6.9rem auto 5.6rem; align-items:center; column-gap:12px;
+  padding:12px 16px; background:var(--panel-2); border:1px solid var(--line); border-radius:12px;
+}
+.rank-row.out{ border-color:rgba(216,67,75,0.4); }
+.rank-place{ min-width:22px; font-family:var(--font-display); font-size:1.1rem; color:var(--muted); }
+.rank-name{ overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:700; }
+.rank-tag{ white-space:nowrap; font-size:0.65rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--red); font-weight:700; }
+.rank-tag.winner{ color:var(--gold); }
+.rank-time{ font-family:var(--font-mono); font-weight:800; font-size:1.55rem; color:var(--text); }
+.rank-correct{ text-align:right; white-space:nowrap; font-family:var(--font-mono); font-size:0.9rem; color:var(--muted); }
+
+/* ---------- full-screen effects (js/effects.js; the confetti is in base.css) ---------- */
+.spark-layer{ position:fixed; inset:0; z-index:9997; pointer-events:none; }
+.spark{ position:absolute; border-radius:50%; animation:sparkOut .55s ease-out forwards; }
+@keyframes sparkOut{
+  0%{ transform:translate(-50%,-50%) translate(0,0) scale(1); opacity:1; }
+  100%{ transform:translate(-50%,-50%) translate(var(--sx),var(--sy)) scale(0.3); opacity:0; }
+}
+.critical-flash{
+  position:fixed; inset:0; z-index:9998; pointer-events:none; opacity:0;
+  background:radial-gradient(circle, rgba(216,67,75,0.4), transparent 70%);
+}
+.critical-flash.pulse{ animation:criticalScreenPulse .45s ease; }
+@keyframes criticalScreenPulse{ 0%{opacity:0;} 35%{opacity:1;} 100%{opacity:0;} }
+
+/* 3-2-1-GO */
+.countdown-overlay{
+  position:fixed; inset:0; z-index:10001; display:flex; align-items:center; justify-content:center;
+  background:rgba(5,6,10,0.82); backdrop-filter:blur(3px);
+}
+.countdown-num{
+  font-family:var(--font-display); font-size:clamp(9rem, 40vw, 20rem); line-height:1; color:var(--gold);
+  text-shadow:0 0 40px rgba(231,183,64,0.6), 0 6px 20px rgba(0,0,0,0.5);
+}
+.countdown-num.go{ color:var(--teal); text-shadow:0 0 50px rgba(62,198,224,0.7), 0 6px 20px rgba(0,0,0,0.5); }
+.countdown-num.tick{ animation:countdownPop .6s ease; }
+@keyframes countdownPop{
+  0%{ transform:scale(0.3); opacity:0; }
+  30%{ transform:scale(1.15); opacity:1; }
+  70%{ transform:scale(1); opacity:1; }
+  100%{ transform:scale(0.9); opacity:0; }
+}
+
+/* ---------- splash: big screen or remote? ----------
+   index.html's first script adds .choosing to <html> every time the page opens (unless ?display). The splash sits
+   outside #stage, so it sizes itself to the screen (it must work on a phone held upright too). */
+.splash{ display:none; }
+html.choosing .splash{
+  position:fixed; inset:0; z-index:10002; display:flex; overflow-y:auto;
+  padding:calc(env(safe-area-inset-top, 0px) + 24px) calc(env(safe-area-inset-right, 0px) + 16px)
+          calc(env(safe-area-inset-bottom, 0px) + 24px) calc(env(safe-area-inset-left, 0px) + 16px);
+}
+html.choosing #app{ visibility:hidden; }
+.splash-inner{ width:100%; max-width:760px; margin:auto; text-align:center; animation:fadeIn .35s ease; }
+.splash-title{ font-size:clamp(2.6rem, 9vw, 4.6rem); }
+.splash-sub{ margin:14px 0 22px; color:var(--muted); font-size:1.05rem; font-weight:600; }
+.splash-choices{ display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:14px; }
+.splash-choice{
+  display:flex; flex-direction:column; align-items:center; gap:6px; padding:24px 20px;
+  background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow);
+  color:var(--text); font-family:var(--font-body);
+  transition:border-color .15s ease, transform .08s ease;
+}
+.splash-choice:focus-visible{ border-color:var(--gold); }
+.splash-choice.remote:focus-visible{ border-color:var(--teal); }
+.splash-choice:active{ transform:scale(0.98); }
+.splash-icon{ font-size:2.4rem; line-height:1; }
+.splash-label{ font-family:var(--font-display); font-size:2rem; letter-spacing:0.03em; line-height:1; color:var(--gold); }
+.splash-choice.remote .splash-label{ color:var(--teal); }
+.splash-note{ max-width:30ch; color:var(--muted); font-size:0.9rem; line-height:1.4; }
+
+/* ---------- dialogs ----------
+   The dialogs, the pairing dialog and its toast are in base.css. Here: the title's size in this
+   app's display font, the narrower "new game?" dialog, and the pairing dialog's note about sound. */
+.modal-title{ font-size:1.6rem; line-height:normal; }
+#confirmModal .modal-box{ max-width:360px; }
+.rc-note{
+  margin-bottom:12px; padding:9px 12px; font-size:0.8rem; color:var(--gold);
+  background:var(--gold-soft); border:1px solid rgba(231,183,64,0.35); border-radius:10px;
+}
+
+/* ---------- hover effects, only with a mouse or trackpad (on a touch screen they stick after a tap) ---------- */
+@media (hover: hover){
+  .icon-btn:hover, .rc-chip:hover, .admin-toggle:not(.open):hover{ border-color:var(--line-hover); }
+  .admin-toggle:not(.open):hover{ color:var(--text); }
+  .splash-choice:hover{ border-color:var(--gold); }
+  .splash-choice.remote:hover{ border-color:var(--teal); }
+}

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>
+  // Every time the site is opened, a splash asks whether this device is the big screen or the remote
+  // (#splash, wired in display.js). Nothing is remembered.
+  //   ?display                 the big screen: no splash. Choosing "The big screen" moves here, so Back returns to the
+  //                            splash; the remote's "Show the game on this device instead" links here.
+  //   ?remote or ?remote=CODE  go to remote.html (old QR codes used index.html?remote=CODE)
+  (function(){
+    var q = new URLSearchParams(location.search);
+    if(q.has('remote')) location.replace('remote.html' + (q.get('remote') ? '?code=' + encodeURIComponent(q.get('remote')) : ''));
+    else if(!q.has('display')) document.documentElement.classList.add('choosing');
+  })();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="A quiz game for a big screen, run from your phone. Each player has a clock that only runs on their turn. The last clock ticking wins.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Beat the Clock">
+<meta name="theme-color" content="#0b0d14">
+<title>Dan's Beat the Clock</title>
+<!-- the browser-tab icon: a ⏱️ emoji, drawn by the browser, so there are no icon files -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%8F%B1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<!-- fonts load without holding up the page; the font stacks in app.css cover them if they never arrive -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/display.css">
+<script src="vendor/mqtt.min.js" defer></script>
+<script src="vendor/qrcode.js" defer></script>
+<script type="module" src="js/display.js"></script>
+</head>
+<body>
+<!-- Every time the site opens: is this device the big screen or the remote? (The script at the top decides whether to show this.) -->
+<div class="splash" id="splash" role="dialog" aria-modal="true" aria-labelledby="splashTitle">
+  <div class="splash-inner">
+    <h1 class="shimmer-title splash-title" id="splashTitle">Dan's Beat the&nbsp;Clock</h1>
+    <p class="splash-sub">What is this device for?</p>
+    <div class="splash-choices">
+      <button type="button" class="splash-choice" id="splashGame">
+        <span class="splash-icon" aria-hidden="true">🖥️</span>
+        <span class="splash-label">The big screen</span>
+        <span class="splash-note">Shows the game to everyone. Best on a laptop or tablet, turned sideways.</span>
+      </button>
+      <button type="button" class="splash-choice remote" id="splashRemote">
+        <span class="splash-icon" aria-hidden="true">📱</span>
+        <span class="splash-label">The remote</span>
+        <span class="splash-note">Runs the game and shows you the questions and answers. Best on a phone.</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="confetti-layer" id="confettiLayer"></div>
+<div class="critical-flash" id="criticalFlash"></div>
+<div class="countdown-overlay" id="countdownOverlay" hidden><div class="countdown-num" id="countdownNum">3</div></div>
+
+<div id="app">
+<div id="stage">
+
+  <div class="topbar">
+    <button type="button" class="rc-chip" id="rcChip" hidden aria-label="Remote control status"><span class="dot" id="rcDot"></span><span id="rcChipText">------</span><span id="rcMuted" hidden title="Sound is locked by the browser">🔇</span></button>
+    <button type="button" class="icon-btn" id="remoteBtn" aria-label="Remote control" title="Remote control">📡</button>
+    <button type="button" class="icon-btn" id="muteBtn" aria-label="Toggle sound" title="Toggle sound">🔊</button>
+  </div>
+
+  <header class="hero" id="hero">
+    <h1 class="shimmer-title">Dan's BEAT THE&nbsp;CLOCK</h1>
+    <p id="heroTagline">Last clock ticking wins.</p>
+  </header>
+
+  <!-- SETUP -->
+  <section class="screen" id="screen-setup">
+    <div class="card setup-card">
+      <label class="field-label" for="playerNameInput">Add players</label>
+      <div class="row">
+        <input type="text" id="playerNameInput" data-limit="name" placeholder="Name…" autocomplete="off">
+        <span class="secs-box"><input type="number" id="playerTimeInput" data-limit="seconds" value="60" step="1" aria-label="Time in seconds" title="Time in seconds"></span>
+        <button type="button" class="btn btn-teal" id="addPlayerBtn">Add</button>
+      </div>
+      <div class="setup-list" id="setupList"></div>
+      <div class="count-note" id="countNote">0 players added</div>
+      <button type="button" class="btn setup-sort-btn" id="autoSortBtn">↕ Sort by time (most first)</button>
+      <button type="button" class="btn btn-gold btn-block btn-lg start-game-btn" id="startGameBtn" data-action="start-game">Start Game</button>
+    </div>
+  </section>
+
+  <!-- GAME -->
+  <section class="screen" id="screen-game" hidden>
+    <div class="game-cols">
+      <div class="game-left">
+        <div class="stage-head" id="stageHeadSolo">
+          <div class="stage-left">
+            <div class="eyebrow" id="soloEyebrow">On the clock</div>
+            <h2 id="activeName">—</h2>
+          </div>
+          <div class="stage-clock" id="clockWrap"><div class="clock-digits" id="activeClock">01:00</div></div>
+        </div>
+
+        <div class="duel-wrap" id="duelHead" hidden>
+          <div class="duel-title" id="duelTitle">The Final</div>
+          <div class="duel-head">
+            <div class="duel-side" id="duelSideA">
+              <div class="duel-name" id="duelNameA">—</div>
+              <div class="duel-clock" id="duelClockA">01:00</div>
+            </div>
+            <div class="duel-vs">VS</div>
+            <div class="duel-side" id="duelSideB">
+              <div class="duel-name" id="duelNameB">—</div>
+              <div class="duel-clock" id="duelClockB">01:00</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ctrl-zone">
+          <div class="zone-run">
+            <div class="ctrl-row">
+              <button type="button" class="btn btn-gold btn-lg" id="startBtn" data-action="start-clock">Start Clock</button>
+              <button type="button" class="btn" id="pauseBtn" data-action="pause">Pause Game</button>
+            </div>
+            <div class="answer-row" id="answerRow">
+              <button type="button" class="btn btn-teal btn-block" id="correctBtn" data-action="correct">Correct</button>
+              <button type="button" class="btn undo-btn" id="undoBtn" data-action="undo" title="Take back the last Correct">↶ Undo</button>
+            </div>
+            <p class="game-hint" id="gameHint">Getting an answer correct stops your clock and passes play to the next player!</p>
+          </div>
+          <div class="zone-over">
+            <div class="timeup-banner" id="timeUpBanner"></div>
+            <div class="admin-wrap" id="adminWrap">
+              <button type="button" class="admin-toggle" id="adminToggle" aria-expanded="false" aria-controls="adjustPanel" title="Show host controls">
+                <span class="admin-toggle-icon">⚙</span><span>Host controls</span>
+              </button>
+              <div class="adjust-panel" id="adjustPanel">
+                <div class="adjust-half">
+                  <label class="field-label" for="bonusTimeInput">Add time to remaining players</label>
+                  <div class="row">
+                    <input type="number" id="bonusTimeInput" value="10" step="1" aria-label="Seconds to add (negative removes)">
+                    <button type="button" class="btn btn-teal" id="bonusTimeBtn" data-action="add-time">Apply</button>
+                  </div>
+                  <div class="adjust-note">Use a negative number to remove time.</div>
+                </div>
+                <div class="adjust-divider"></div>
+                <div class="adjust-half">
+                  <label class="field-label" for="setTimeInput">Set all clocks to</label>
+                  <div class="row">
+                    <input type="number" id="setTimeInput" data-limit="seconds" value="60" step="1" aria-label="Seconds to set all clocks to">
+                    <button type="button" class="btn btn-teal" id="setTimeBtn" data-action="set-time">Set</button>
+                  </div>
+                  <div class="adjust-note">Sets every remaining player's clock.</div>
+                </div>
+              </div>
+            </div>
+            <div class="footer-actions" id="continueRow">
+              <button type="button" class="btn btn-lg" id="continueBtn" data-action="continue">Continue →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="game-right">
+        <div class="leaderboard" id="leaderboard"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULT -->
+  <section class="screen" id="screen-result" hidden>
+    <div class="result-cols">
+      <div class="result-left">
+        <div class="result-banner">
+          <div class="result-title" id="resultTitle">—</div>
+          <div class="result-sub">Thanks for playing my quiz!</div>
+        </div>
+        <div class="stats-grid" id="statsGrid"></div>
+        <div class="footer-actions"><button type="button" class="btn btn-lg" id="newGameBtn">New Game</button></div>
+      </div>
+      <div class="result-right">
+        <div class="rank-list" id="rankList"></div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</div>
+
+<!-- Pairing a phone as the remote (js/display-remote.js) -->
+<div class="modal-overlay" id="remoteModal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="rcTitle">
+    <div class="modal-title" id="rcTitle">Remote control</div>
+    <div class="modal-sub">Scan this with a phone to use it as a remote for this screen.</div>
+    <div class="rc-qr" id="rcQr"></div>
+    <div class="rc-code-label">Room code</div>
+    <div class="rc-code" id="rcCode">------</div>
+    <div class="rc-link" id="rcLink"></div>
+    <div class="rc-status" id="rcStatus">Connecting…</div>
+    <div class="rc-note" id="rcAudioNote" hidden>🔇 Sound is locked by the browser. Tap anywhere on this screen once to turn it on.</div>
+    <div class="modal-actions">
+      <button type="button" class="btn" id="rcCopy">Copy link</button>
+      <button type="button" class="btn" id="rcNew">New code</button>
+    </div>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-teal" id="rcClose">Done</button>
+    </div>
+    <div class="modal-links">
+      <a class="link-btn" id="rcHere" href="remote.html" target="_blank" rel="noopener">Open the remote on this device</a>
+      <button type="button" class="link-btn" id="rcOff">Turn remote off</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast-root" id="toastRoot" aria-live="polite"></div>
+
+<div class="modal-overlay" id="confirmModal" hidden>
+  <div class="modal-box">
+    <div class="modal-title">Start a new game?</div>
+    <div class="modal-sub">This clears the current players and results.</div>
+    <div class="modal-actions">
+      <button type="button" class="btn" id="confirmCancelBtn">Cancel</button>
+      <button type="button" class="btn btn-red" id="confirmYesBtn">New Game</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,80 @@
+/* Beat the Clock's look: its colours, fonts and corners, which base.css uses, and the styles both of its
+   pages share: more buttons, rows of boxes, the seconds box and the players editor. */
+
+:root{
+  --bg:#0b0d14;
+  --panel:#151827;
+  --panel-2:#1c2032;
+  --raised:#1c2032;                      /* buttons */
+  --line:rgba(255,255,255,0.09);
+  --line-2:rgba(255,255,255,0.09);       /* the edges of buttons */
+  --line-hover:rgba(255,255,255,0.3);
+  --gold:#e7b740;  --gold-hover:#f0c358;  --gold-soft:rgba(231,183,64,0.14);  --gold-ink:#211703;
+  --teal:#3ec6e0;  --teal-hover:#5cd3ea;  --teal-soft:rgba(62,198,224,0.14);  --teal-ink:#062a33;
+  --red:#d8434b;   --red-hover:#e3636a;   --red-soft:rgba(216,67,75,0.14);    --red-ink:#2c0a0c;
+  --text:#f3f1ea;
+  --muted:#8b90a6;
+  --disabled-bg:#20222b;  --disabled-line:#2a2d38;  --disabled-ink:#6d7182;
+  --radius:16px;
+  --shadow:0 24px 60px rgba(0,0,0,0.5);
+  --font-display:'Bebas Neue','Oswald','Arial Narrow',sans-serif;
+  --font-body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --font-mono:'JetBrains Mono','SFMono-Regular',Consolas,monospace;
+
+  /* the names base.css uses */
+  --font-display-weight:400;             /* Bebas Neue has just the one weight */
+  --ok:var(--teal);  --ok-soft:var(--teal-soft);         /* connected, done */
+  --focus:var(--teal);  --focus-soft:rgba(62,198,224,0.25);
+  --field:var(--panel-2);                /* text and number boxes */
+  --radius-card:var(--radius);
+  --radius-dialog:var(--radius);
+  --backdrop:
+    radial-gradient(ellipse 900px 550px at 50% -12%, rgba(231,183,64,0.12), transparent 60%),
+    radial-gradient(ellipse 800px 550px at 105% 105%, rgba(216,67,75,0.10), transparent 60%),
+    var(--bg);
+}
+
+/* ---------- more buttons ---------- */
+.btn-teal{ background:var(--teal); border-color:var(--teal); color:var(--teal-ink); }
+.btn-red{ background:var(--red); border-color:var(--red); color:var(--red-ink); }
+.btn-block{ width:100%; padding:15px; font-size:1rem; }
+.btn-lg{ padding:16px 26px; font-size:1.05rem; }
+
+/* ---------- a row of boxes and buttons ---------- */
+.row{ display:flex; gap:10px; flex-wrap:wrap; }
+.row > input[type=text]{ flex:2; min-width:120px; }
+.row > input[type=number], .row > .secs-box{ flex:1; min-width:90px; }
+
+/* a seconds box with "sec" written inside it on the right (the number's up/down arrows are hidden to make room) */
+.secs-box{ position:relative; display:block; min-width:0; }
+.secs-box > input[type=number]{ display:block; width:100%; padding-right:36px; text-align:right; appearance:textfield; -moz-appearance:textfield; }
+.secs-box > input::-webkit-inner-spin-button, .secs-box > input::-webkit-outer-spin-button{ -webkit-appearance:none; margin:0; }
+.secs-box::after{
+  content:'sec'; position:absolute; right:10px; top:50%; transform:translateY(-50%); pointer-events:none;
+  font-size:11px; font-weight:700; letter-spacing:0.04em; color:var(--muted);
+}
+
+/* ---------- player list rows (js/player-list.js); each page sets the sizes ---------- */
+.plist-row{
+  display:flex; align-items:center;
+  background:var(--panel-2); border:1px solid var(--line); border-radius:12px;
+}
+.plist-row .plist-name{ flex:1 1 0; min-width:0; }
+.plist-row .secs-box{ flex:0 0 auto; }
+.plist-btn{
+  display:flex; align-items:center; justify-content:center; padding:0;
+  background:var(--panel); border:1px solid var(--line); color:var(--text);
+  transition:border-color .15s ease, transform .08s ease, color .15s ease;
+}
+.plist-btn:active{ transform:scale(0.94); }
+.plist-btn:disabled{ opacity:0.25; cursor:not-allowed; }
+.plist-btn.remove:active{ color:var(--red); border-color:var(--red); }
+.plist-empty{ color:var(--muted); font-size:0.88rem; text-align:center; padding:18px 8px; }
+
+/* ---------- hover effects, only with a mouse or trackpad ---------- */
+@media (hover: hover){
+  .plist-btn:hover{ border-color:var(--line-hover); }
+  .btn-teal:hover{ background:var(--teal-hover); }
+  .btn-red:hover{ background:var(--red-hover); }
+  .plist-btn.remove:hover{ color:var(--red); border-color:var(--red); }
+}
