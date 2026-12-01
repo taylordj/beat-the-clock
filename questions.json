@@ -1,1004 +1,4004 @@
 {
     "questions": [
         {
-            "question": "Who wrote the novel \"Lord of the Flies\"?",
-            "answer": "William Golding"
-        },
-        {
-            "question": "Which city hosted the 2008 Summer Olympics?",
-            "answer": "Beijing"
-        },
-        {
-            "question": "Which historical figure was executed by guillotine in 1793?",
-            "answer": "Marie Antoinette"
-        },
-        {
-            "question": "Who is the Norse god of mischief?",
-            "answer": "Loki"
-        },
-        {
-            "question": "Which band is known for the song \"Stairway to Heaven\"?",
-            "answer": "Led Zeppelin"
-        },
-        {
-            "question": "What is the currency of Vietnam?",
-            "answer": "Dong"
-        },
-        {
-            "question": "In which city would you find the Statue of Liberty?",
-            "answer": "New York City"
-        },
-        {
-            "question": "What is the name of the longest bone in the human body?",
-            "answer": "Femur"
-        },
-        {
-            "question": "Which river forms part of the border between the US and Mexico?",
-            "answer": "Rio Grande"
-        },
-        {
-            "question": "In which year was the United Nations founded?",
-            "answer": "1945"
-        },
-        {
-            "question": "What is the name of the ship that carried the Pilgrims to America in 1620?",
-            "answer": "Mayflower"
-        },
-        {
-            "question": "What is 99 doubled?",
-            "answer": "198"
-        },
-        {
-            "question": "Who played the role of Hannibal Lecter in \"The Silence of the Lambs\"?",
-            "answer": "Anthony Hopkins"
-        },
-        {
-            "question": "What is the main ingredient in hummus?",
-            "answer": "Chickpeas"
-        },
-        {
-            "question": "Which 2003 Pixar film features a family of clownfish?",
-            "answer": "Finding Nemo"
-        },
-        {
-            "question": "In which sport is the term \"offside\" commonly used?",
-            "answer": "Football"
-        },
-        {
-            "question": "Who directed the film \"Inception\"?",
-            "answer": "Christopher Nolan"
-        },
-        {
-            "question": "What is the name of the wizard in \"The Lord of the Rings\"?",
-            "answer": "Gandalf"
-        },
-        {
-            "question": "Who wrote the novel \"One Hundred Years of Solitude\"?",
-            "answer": "Gabriel García Márquez"
-        },
-        {
-            "question": "What is the name of the mountain range that runs along the western edge of South America?",
-            "answer": "Andes"
-        },
-        {
-            "question": "What is the primary source of energy for Earth's climate system?",
-            "answer": "Sun"
-        },
-        {
-            "question": "Which country is known for the ancient ruins of Angkor Wat?",
-            "answer": "Cambodia"
-        },
-        {
-            "question": "Which country is home to the Great Barrier Reef?",
-            "answer": "Australia"
-        },
-        {
-            "question": "Which country is known as the \"Land of a Thousand Lakes\"?",
-            "answer": "Finland"
-        },
-        {
-            "question": "What is the largest species of penguin?",
-            "answer": "Emperor penguin"
-        },
-        {
-            "question": "Which element is represented by the symbol Na on the periodic table?",
-            "answer": "Sodium"
-        },
-        {
-            "question": "What is the chemical formula for carbon dioxide?",
-            "answer": "CO₂"
-        },
-        {
-            "question": "What is the capital city of Iceland?",
-            "answer": "Reykjavik"
-        },
-        {
-            "question": "Which equine animal is known for its black and white stripes?",
-            "answer": "Zebra"
-        },
-        {
-            "question": "Which U.S. state is known as the \"Empire State\"?",
-            "answer": "New York"
-        },
-        {
-            "question": "Which Egyptian queen was married to Mark Antony?",
-            "answer": "Cleopatra"
-        },
-        {
-            "question": "Which scientist is known for the laws of planetary motion?",
-            "answer": "Johannes Kepler"
-        },
-        {
-            "question": "What is the name of the first book in the Bible?",
-            "answer": "Genesis"
-        },
-        {
-            "question": "Which planet has a moon named Europa?",
-            "answer": "Jupiter"
-        },
-        {
-            "question": "What is 81 divided by 3?",
-            "answer": "27"
-        },
-        {
-            "question": "Which planet is known for its prominent ring system?",
-            "answer": "Saturn"
-        },
-        {
-            "question": "Which element has the atomic number 1?",
-            "answer": "Hydrogen"
-        },
-        {
-            "question": "Which historical figure founded the Mongol Empire?",
-            "answer": "Genghis Khan"
-        },
-        {
-            "question": "Who painted \"Starry Night\"?",
-            "answer": "Vincent van Gogh"
-        },
-        {
-            "question": "Which country hosted the 2020 Summer Olympics, held in 2021?",
-            "answer": "Japan"
-        },
-        {
-            "question": "Which band is known for the song \"Purple Haze\"?",
-            "answer": "The Jimi Hendrix Experience"
-        },
-        {
-            "question": "In Greek mythology, who is the goddess of love?",
-            "answer": "Aphrodite"
-        },
-        {
-            "question": "What is the name of the currency used in China?",
-            "answer": "Yuan"
-        },
-        {
-            "question": "Which river flows through Budapest, Hungary?",
-            "answer": "Danube"
-        },
-        {
-            "question": "In which city would you find the Acropolis?",
-            "answer": "Athens"
-        },
-        {
-            "question": "What is the name of the bone commonly called the collarbone?",
-            "answer": "Clavicle"
-        },
-        {
-            "question": "In which year did the Spanish Civil War begin?",
-            "answer": "1936"
-        },
-        {
-            "question": "What is the name of the first man to walk on the moon?",
-            "answer": "Neil Armstrong"
-        },
-        {
-            "question": "Who played the role of Harry Potter in the film series?",
-            "answer": "Daniel Radcliffe"
-        },
-        {
-            "question": "In which sport is the term \"knockout\" used for a decisive victory?",
-            "answer": "Boxing"
-        },
-        {
-            "question": "What is the main ingredient in tabbouleh?",
-            "answer": "Parsley"
+            "question": "In which city would you find the Burj Khalifa?",
+            "answer": "Dubai"
         },
         {
             "question": "Which 1968 film features a supercomputer named HAL 9000?",
             "answer": "2001: A Space Odyssey"
         },
         {
-            "question": "Who directed the film \"Blade Runner\"?",
-            "answer": "Ridley Scott"
+            "question": "How many sides does a 50p coin have?",
+            "answer": "7"
         },
         {
-            "question": "Who wrote the novel \"Dracula\"?",
-            "answer": "Bram Stoker"
+            "question": "What is a male bee called?",
+            "answer": "Drone"
         },
         {
-            "question": "What is the name of the desert in southern Africa?",
-            "answer": "Kalahari"
-        },
-        {
-            "question": "Which country is famous for the ancient ruins of Machu Picchu?",
-            "answer": "Peru"
-        },
-        {
-            "question": "Which African country has the most pyramids?",
-            "answer": "Sudan"
-        },
-        {
-            "question": "Which country is known as the \"Land of Fire and Ice\"?",
-            "answer": "Iceland"
-        },
-        {
-            "question": "What is the name of the largest ocean on Earth?",
-            "answer": "Pacific Ocean"
-        },
-        {
-            "question": "Fe is the chemical symbol for which element?",
-            "answer": "Iron"
-        },
-        {
-            "question": "What is the chemical formula for table salt?",
-            "answer": "NaCl"
-        },
-        {
-            "question": "What is the capital city of Thailand?",
-            "answer": "Bangkok"
-        },
-        {
-            "question": "Which Roman emperor built a famous wall in Britain?",
-            "answer": "Hadrian"
-        },
-        {
-            "question": "Which animal is known for its long neck and spots?",
-            "answer": "Giraffe"
-        },
-        {
-            "question": "Who is known as the \"Father of the Computer\"?",
-            "answer": "Charles Babbage"
-        },
-        {
-            "question": "Which scientist formulated the theory of electromagnetism?",
-            "answer": "James Clerk Maxwell"
-        },
-        {
-            "question": "Which band is known for the song \"Wonderwall\"?",
-            "answer": "Oasis"
-        },
-        {
-            "question": "What is the name of the currency used in Switzerland?",
-            "answer": "Swiss Franc"
-        },
-        {
-            "question": "Which planet has a moon named Oberon?",
-            "answer": "Uranus"
-        },
-        {
-            "question": "What is the name of the river that flows through Rome?",
-            "answer": "Tiber"
-        },
-        {
-            "question": "In which year was the first modern Olympic Games held?",
-            "answer": "1896"
-        },
-        {
-            "question": "What is the atomic number of oxygen?",
-            "answer": "8"
-        },
-        {
-            "question": "Who played the role of Darth Vader's voice in the \"Star Wars\" films?",
-            "answer": "James Earl Jones"
-        },
-        {
-            "question": "Which sport is played at the Super Bowl?",
-            "answer": "American football"
-        },
-        {
-            "question": "Which Viking explorer is credited with discovering North America around 1000 AD?",
-            "answer": "Leif Erikson"
-        },
-        {
-            "question": "Who directed the film \"The Godfather\"?",
-            "answer": "Francis Ford Coppola"
-        },
-        {
-            "question": "Who wrote the novel \"Frankenstein\"?",
-            "answer": "Mary Shelley"
-        },
-        {
-            "question": "Which country is known for the ancient ruins of Chichen Itza?",
-            "answer": "Mexico"
-        },
-        {
-            "question": "What is 7 times 8?",
-            "answer": "56"
-        },
-        {
-            "question": "Which gas is the second most abundant element in the universe?",
-            "answer": "Helium"
-        },
-        {
-            "question": "What is the primary language spoken in Brazil?",
-            "answer": "Portuguese"
-        },
-        {
-            "question": "What is the largest species of lizard?",
-            "answer": "Komodo dragon"
-        },
-        {
-            "question": "Which element has the chemical symbol K?",
-            "answer": "Potassium"
-        },
-        {
-            "question": "What is the capital city of Argentina?",
-            "answer": "Buenos Aires"
-        },
-        {
-            "question": "Which pharaoh is famous for his intact tomb discovered in 1922?",
-            "answer": "Tutankhamun"
-        },
-        {
-            "question": "Which country is known for the ancient city of Petra?",
-            "answer": "Jordan"
-        },
-        {
-            "question": "Which English king had six wives?",
-            "answer": "Henry VIII"
-        },
-        {
-            "question": "Which historical figure was known as the \"Maid of Orléans\"?",
-            "answer": "Joan of Arc"
-        },
-        {
-            "question": "Which band is known for the song \"Back in Black\"?",
-            "answer": "AC/DC"
-        },
-        {
-            "question": "Which U.S. state is known as the \"Sunshine State\"?",
-            "answer": "Florida"
-        },
-        {
-            "question": "Which planet is known as the Red Planet?",
-            "answer": "Mars"
-        },
-        {
-            "question": "What is the currency of Thailand?",
-            "answer": "Baht"
-        },
-        {
-            "question": "Who painted the \"Mona Lisa\"?",
-            "answer": "Leonardo da Vinci"
-        },
-        {
-            "question": "Which river flows through Lisbon, Portugal?",
-            "answer": "Tagus"
-        },
-        {
-            "question": "Which country hosted the 2016 Summer Olympics?",
-            "answer": "Brazil"
-        },
-        {
-            "question": "In Greek mythology, who is the god of war?",
-            "answer": "Ares"
-        },
-        {
-            "question": "In which year was the Magna Carta signed?",
-            "answer": "1215"
-        },
-        {
-            "question": "What is the sum of the first three prime numbers?",
-            "answer": "10"
-        },
-        {
-            "question": "In which city is the Eiffel Tower located?",
-            "answer": "Paris"
-        },
-        {
-            "question": "Who played the role of Maximus in \"Gladiator\"?",
-            "answer": "Russell Crowe"
-        },
-        {
-            "question": "In which organ of the body is insulin produced?",
-            "answer": "Pancreas"
-        },
-        {
-            "question": "What is the main ingredient in guacamole?",
-            "answer": "Avocado"
-        },
-        {
-            "question": "In which sport is the term \"slalom\" used?",
-            "answer": "Skiing"
-        },
-        {
-            "question": "Which 1997 film features a romance between Jack and Rose aboard a doomed ship?",
-            "answer": "Titanic"
-        },
-        {
-            "question": "Who directed the film \"Good Will Hunting\"?",
-            "answer": "Gus Van Sant"
-        },
-        {
-            "question": "What is the name of the wizarding school in the \"Harry Potter\" series?",
-            "answer": "Hogwarts"
-        },
-        {
-            "question": "What is the name of the desert that covers much of northern Africa?",
-            "answer": "Sahara"
-        },
-        {
-            "question": "Who wrote the poem \"The Raven\"?",
-            "answer": "Edgar Allan Poe"
-        },
-        {
-            "question": "Which African country is known as the \"Rainbow Nation\"?",
-            "answer": "South Africa"
-        },
-        {
-            "question": "What is the largest species of dolphin?",
-            "answer": "Orca"
-        },
-        {
-            "question": "Which animal is known as the \"King of the Jungle\"?",
-            "answer": "Lion"
-        },
-        {
-            "question": "Which scientist proposed the theory of evolution by natural selection?",
-            "answer": "Charles Darwin"
-        },
-        {
-            "question": "What is the chemical symbol for tungsten?",
-            "answer": "W"
-        },
-        {
-            "question": "What gas makes up about 78% of Earth's atmosphere?",
-            "answer": "Nitrogen"
-        },
-        {
-            "question": "What is the capital city of Kenya?",
-            "answer": "Nairobi"
-        },
-        {
-            "question": "In which country was the car manufacturer Volvo founded?",
-            "answer": "Sweden"
-        },
-        {
-            "question": "Which country is known for the ancient ruins of Pompeii?",
-            "answer": "Italy"
-        },
-        {
-            "question": "Which band performed the hit song \"Bohemian Rhapsody\"?",
-            "answer": "Queen"
-        },
-        {
-            "question": "Which U.S. state is known as the \"Golden State\"?",
-            "answer": "California"
-        },
-        {
-            "question": "Which historical figure led the Bolshevik Revolution in 1917?",
-            "answer": "Vladimir Lenin"
-        },
-        {
-            "question": "What is the currency of Japan?",
-            "answer": "Yen"
-        },
-        {
-            "question": "Which river flows through Dublin, Ireland?",
-            "answer": "Liffey"
-        },
-        {
-            "question": "In Norse mythology, who is the god of thunder?",
-            "answer": "Thor"
-        },
-        {
-            "question": "In which year did the Titanic sink?",
-            "answer": "1912"
-        },
-        {
-            "question": "Who played the role of the Joker in \"The Dark Knight\"?",
-            "answer": "Heath Ledger"
-        },
-        {
-            "question": "In which city would you find the Colosseum?",
-            "answer": "Rome"
-        },
-        {
-            "question": "In which sport is the term \"scrum\" used?",
-            "answer": "Rugby"
-        },
-        {
-            "question": "Which fruit is known as the \"king of fruits\" and is famous for its strong smell?",
-            "answer": "Durian"
-        },
-        {
-            "question": "Which 1980s TV show featured a talking car named KITT?",
-            "answer": "Knight Rider"
-        },
-        {
-            "question": "Who directed the film \"E.T. the Extra-Terrestrial\"?",
-            "answer": "Steven Spielberg"
-        },
-        {
-            "question": "What is the name of the fictional detective created by Arthur Conan Doyle?",
-            "answer": "Sherlock Holmes"
-        },
-        {
-            "question": "Who wrote the novel \"A Clockwork Orange\"?",
-            "answer": "Anthony Burgess"
-        },
-        {
-            "question": "Which country is known for the dance called the tango?",
-            "answer": "Argentina"
-        },
-        {
-            "question": "What is the largest mammal in the world?",
-            "answer": "Blue whale"
-        },
-        {
-            "question": "What is the capital city of Morocco?",
-            "answer": "Rabat"
-        },
-        {
-            "question": "Which scientist discovered penicillin?",
-            "answer": "Alexander Fleming"
-        },
-        {
-            "question": "Which country is known for the ancient city of Carthage?",
-            "answer": "Tunisia"
-        },
-        {
-            "question": "What is the square root of 64?",
-            "answer": "8"
-        },
-        {
-            "question": "What is the name of the strait that separates Europe and Africa?",
-            "answer": "Gibraltar"
-        },
-        {
-            "question": "Which band released the album \"Rumours\"?",
-            "answer": "Fleetwood Mac"
-        },
-        {
-            "question": "Which U.S. state is known as the \"Lone Star State\"?",
-            "answer": "Texas"
-        },
-        {
-            "question": "What is the name of the currency used in Mexico?",
-            "answer": "Peso"
-        },
-        {
-            "question": "Which historical figure was the last Tsar of Russia?",
-            "answer": "Nicholas II"
-        },
-        {
-            "question": "What is the name of the river that flows through London?",
-            "answer": "Thames"
-        },
-        {
-            "question": "In which year did the Cuban Missile Crisis occur?",
-            "answer": "1962"
-        },
-        {
-            "question": "Who is the Greek goddess of wisdom?",
-            "answer": "Athena"
-        },
-        {
-            "question": "Who played Jack Sparrow in the \"Pirates of the Caribbean\" films?",
-            "answer": "Johnny Depp"
-        },
-        {
-            "question": "In which sport is the term \"bogey\" used?",
-            "answer": "Golf"
-        },
-        {
-            "question": "Which 1994 Disney film features a character named Simba?",
-            "answer": "The Lion King"
-        },
-        {
-            "question": "Who directed the film \"The Grand Budapest Hotel\"?",
-            "answer": "Wes Anderson"
-        },
-        {
-            "question": "What is the name of the fictional continent in \"Game of Thrones\"?",
-            "answer": "Westeros"
-        },
-        {
-            "question": "Who wrote the novel \"Pride and Prejudice\"?",
-            "answer": "Jane Austen"
-        },
-        {
-            "question": "Which country is known for the ancient ruins of Knossos?",
-            "answer": "Greece"
-        },
-        {
-            "question": "Which country is known as the \"Land of the Rising Sun\"?",
+            "question": "Which country hosted the 2020 Summer Olympics, held in 2021?",
             "answer": "Japan"
         },
         {
-            "question": "Which band is known for the song \"Don't Stop Believin'\"?",
-            "answer": "Journey"
+            "question": "Who was known as the \"Virgin Queen\"?",
+            "answer": "Elizabeth I"
         },
         {
-            "question": "What is the smallest country in the world by land area?",
-            "answer": "Vatican City"
+            "question": "Which band is known for the song \"Karma Chameleon\"?",
+            "answer": "Culture Club"
         },
         {
-            "question": "What is the capital city of Brazil?",
-            "answer": "Brasília"
+            "question": "What is the longest river in the UK?",
+            "answer": "Severn"
         },
         {
-            "question": "What is the currency of Indonesia?",
-            "answer": "Rupiah"
+            "question": "Which Christian period of fasting begins on Ash Wednesday?",
+            "answer": "Lent"
         },
         {
-            "question": "Which scientist is known for the theory of relativity?",
-            "answer": "Albert Einstein"
+            "question": "Who wrote \"Alice's Adventures in Wonderland\"?",
+            "answer": "Lewis Carroll"
         },
         {
-            "question": "Which historical figure was known as the \"Sun King\"?",
-            "answer": "Louis XIV"
+            "question": "Which French dessert has a hard, caramelised sugar topping?",
+            "answer": "Crème brûlée"
         },
         {
-            "question": "In which country is the Taj Mahal located?",
-            "answer": "India"
+            "question": "Who played Hannibal Lecter in \"The Silence of the Lambs\"?",
+            "answer": "Anthony Hopkins"
         },
         {
-            "question": "Which river flows through Prague, Czech Republic?",
-            "answer": "Vltava"
+            "question": "In which year did the first man land on the Moon?",
+            "answer": "1969"
         },
         {
-            "question": "In which year did World War II end?",
-            "answer": "1945"
-        },
-        {
-            "question": "In Roman mythology, who is the god of the sea?",
-            "answer": "Neptune"
-        },
-        {
-            "question": "Who played the role of Sarah Connor in \"Terminator 2: Judgment Day\"?",
-            "answer": "Linda Hamilton"
-        },
-        {
-            "question": "In which sport would you perform a slam dunk?",
-            "answer": "Basketball"
-        },
-        {
-            "question": "Who directed the film \"La La Land\"?",
-            "answer": "Damien Chazelle"
-        },
-        {
-            "question": "Who is the author of \"The Great Gatsby\"?",
-            "answer": "F. Scott Fitzgerald"
-        },
-        {
-            "question": "Which country is known for the dance called the flamenco?",
-            "answer": "Spain"
-        },
-        {
-            "question": "Which band is known for the song \"Paint It Black\"?",
-            "answer": "The Rolling Stones"
-        },
-        {
-            "question": "What is the largest planet in our solar system?",
-            "answer": "Jupiter"
-        },
-        {
-            "question": "What is the currency of Malaysia?",
-            "answer": "Ringgit"
-        },
-        {
-            "question": "What is the capital city of Australia?",
-            "answer": "Canberra"
-        },
-        {
-            "question": "What is the name of the river that flows through Paris?",
-            "answer": "Seine"
-        },
-        {
-            "question": "Which historical figure was the first female Prime Minister of the UK?",
-            "answer": "Margaret Thatcher"
-        },
-        {
-            "question": "In which year did the American Declaration of Independence get adopted?",
-            "answer": "1776"
-        },
-        {
-            "question": "Who played the role of Trinity in \"The Matrix\"?",
-            "answer": "Carrie-Anne Moss"
-        },
-        {
-            "question": "Who is the Roman goddess of love?",
-            "answer": "Venus"
-        },
-        {
-            "question": "In which sport would you perform a triple axel?",
-            "answer": "Figure skating"
-        },
-        {
-            "question": "Who directed the film \"Psycho\"?",
-            "answer": "Alfred Hitchcock"
-        },
-        {
-            "question": "Who wrote the novel \"1984\"?",
-            "answer": "George Orwell"
-        },
-        {
-            "question": "Which band is known for the song \"Comfortably Numb\"?",
-            "answer": "Pink Floyd"
-        },
-        {
-            "question": "Which animal is the fastest land mammal?",
-            "answer": "Cheetah"
-        },
-        {
-            "question": "What is the currency of South Korea?",
-            "answer": "Won"
-        },
-        {
-            "question": "What is the capital city of Canada?",
-            "answer": "Ottawa"
-        },
-        {
-            "question": "What is the name of the river that flows through Cairo?",
-            "answer": "Nile"
-        },
-        {
-            "question": "Which historical figure was known as the \"Great Emancipator\"?",
-            "answer": "Abraham Lincoln"
-        },
-        {
-            "question": "In which year did the Berlin Wall fall?",
-            "answer": "1989"
-        },
-        {
-            "question": "Who played the role of Clarice Starling in \"The Silence of the Lambs\"?",
-            "answer": "Jodie Foster"
-        },
-        {
-            "question": "In Greek mythology, who is the god of wine?",
-            "answer": "Dionysus"
-        },
-        {
-            "question": "In which sport would you perform a googly?",
-            "answer": "Cricket"
-        },
-        {
-            "question": "Who wrote the play \"The Crucible\"?",
-            "answer": "Arthur Miller"
-        },
-        {
-            "question": "What is 71 minus 22?",
-            "answer": "49"
-        },
-        {
-            "question": "Who directed the film \"The Shawshank Redemption\"?",
-            "answer": "Frank Darabont"
-        },
-        {
-            "question": "What is the currency of Egypt?",
-            "answer": "Egyptian pound"
-        },
-        {
-            "question": "Which band is known for the album \"Abbey Road\"?",
-            "answer": "The Beatles"
-        },
-        {
-            "question": "Which country is the largest producer of coffee in the world?",
-            "answer": "Brazil"
-        },
-        {
-            "question": "Which river flows through Warsaw, Poland?",
-            "answer": "Vistula"
-        },
-        {
-            "question": "What is the capital city of Egypt?",
-            "answer": "Cairo"
-        },
-        {
-            "question": "Which historical figure led the Haitian Revolution?",
-            "answer": "Toussaint Louverture"
-        },
-        {
-            "question": "In which year did the first iPhone launch?",
-            "answer": "2007"
-        },
-        {
-            "question": "Who played the role of Tony Stark in the \"Iron Man\" films?",
-            "answer": "Robert Downey Jr."
-        },
-        {
-            "question": "In which sport is the term \"deuce\" used?",
-            "answer": "Tennis"
-        },
-        {
-            "question": "Who wrote the novel \"To Kill a Mockingbird\"?",
-            "answer": "Harper Lee"
-        },
-        {
-            "question": "What is the currency of Sweden?",
-            "answer": "Krona"
-        },
-        {
-            "question": "Who directed the film \"Pulp Fiction\"?",
-            "answer": "Quentin Tarantino"
-        },
-        {
-            "question": "Which river flows through Buenos Aires, Argentina?",
-            "answer": "Río de la Plata"
-        },
-        {
-            "question": "Which band is known for the song \"Sweet Child O' Mine\"?",
-            "answer": "Guns N' Roses"
-        },
-        {
-            "question": "What is the smallest planet in our solar system?",
-            "answer": "Mercury"
-        },
-        {
-            "question": "Which historical figure was the first Emperor of China?",
-            "answer": "Qin Shi Huang"
-        },
-        {
-            "question": "What is the capital city of Russia?",
-            "answer": "Moscow"
-        },
-        {
-            "question": "In which year did the Battle of Waterloo take place?",
-            "answer": "1815"
-        },
-        {
-            "question": "Who played the role of Katniss Everdeen in \"The Hunger Games\" films?",
-            "answer": "Jennifer Lawrence"
-        },
-        {
-            "question": "In which sport would you use a pommel horse?",
-            "answer": "Gymnastics"
-        },
-        {
-            "question": "Who wrote the novel \"The Picture of Dorian Gray\"?",
-            "answer": "Oscar Wilde"
-        },
-        {
-            "question": "What is the name of the currency used in India?",
-            "answer": "Rupee"
-        },
-        {
-            "question": "Which river flows through Amsterdam, Netherlands?",
-            "answer": "Amstel"
-        },
-        {
-            "question": "Which band is known for the song \"Hotel California\"?",
-            "answer": "Eagles"
-        },
-        {
-            "question": "What is the largest organ in the human body?",
-            "answer": "Skin"
-        },
-        {
-            "question": "Which historical figure was known as the \"Iron Chancellor\"?",
-            "answer": "Otto von Bismarck"
+            "question": "Which Italian Renaissance artist painted \"The Birth of Venus\"?",
+            "answer": "Sandro Botticelli"
         },
         {
             "question": "What is the capital city of South Korea?",
             "answer": "Seoul"
         },
         {
-            "question": "In which year did the American Civil War end?",
-            "answer": "1865"
+            "question": "Which car manufacturer made the Beetle?",
+            "answer": "Volkswagen"
         },
         {
-            "question": "Who played the role of Forrest Gump in the 1994 film?",
-            "answer": "Tom Hanks"
+            "question": "Which Viking explorer is credited with reaching North America around 1000 AD?",
+            "answer": "Leif Erikson"
         },
         {
-            "question": "Who wrote the novel \"Moby-Dick\"?",
-            "answer": "Herman Melville"
+            "question": "Which scientist discovered penicillin?",
+            "answer": "Alexander Fleming"
         },
         {
-            "question": "In which sport is the term \"chukkas\" used?",
-            "answer": "Polo"
+            "question": "What is the name of the Māori war dance performed by the All Blacks?",
+            "answer": "Haka"
         },
         {
-            "question": "What is the name of the currency used in South Africa?",
-            "answer": "Rand"
+            "question": "Which slow-moving mammal spends most of its life hanging upside down in trees?",
+            "answer": "Sloth"
         },
         {
-            "question": "Which historical figure was the first President of South Africa after apartheid?",
-            "answer": "Nelson Mandela"
+            "question": "Who directed the film \"The Grand Budapest Hotel\"?",
+            "answer": "Wes Anderson"
         },
         {
-            "question": "What is the name of the river that flows through Washington, D.C.?",
-            "answer": "Potomac"
+            "question": "The Suez Canal connects the Mediterranean Sea with which sea?",
+            "answer": "Red Sea"
         },
         {
-            "question": "In which year did the Battle of Hastings occur?",
-            "answer": "1066"
+            "question": "What is the square root of 64?",
+            "answer": "8"
         },
         {
-            "question": "Which band is known for the song \"Smells Like Teen Spirit\"?",
-            "answer": "Nirvana"
+            "question": "In which Shakespeare play does the fairy king Oberon appear?",
+            "answer": "A Midsummer Night's Dream"
         },
         {
-            "question": "What is the name of the largest bone in the human arm?",
-            "answer": "Humerus"
+            "question": "What kind of animal is Sonic in Sega's video games?",
+            "answer": "Hedgehog"
         },
         {
-            "question": "Who played the role of Rick Blaine in \"Casablanca\"?",
-            "answer": "Humphrey Bogart"
+            "question": "What is a word that means the same as another word called?",
+            "answer": "Synonym"
         },
         {
-            "question": "Who wrote the novel \"Jane Eyre\"?",
-            "answer": "Charlotte Brontë"
+            "question": "Which Beatle was shot dead in New York in 1980?",
+            "answer": "John Lennon"
         },
         {
-            "question": "What is the currency of Turkey?",
-            "answer": "Lira"
+            "question": "To the nearest degree, what is normal human body temperature in Celsius?",
+            "answer": "37"
         },
         {
-            "question": "In which year did the French Revolution begin?",
-            "answer": "1789"
+            "question": "What is the main ingredient in hummus?",
+            "answer": "Chickpeas"
         },
         {
-            "question": "Which artist is known for the song \"Billie Jean\"?",
-            "answer": "Michael Jackson"
+            "question": "Which line of longitude runs through Greenwich?",
+            "answer": "Prime Meridian (accept Greenwich Meridian, 0 degrees)"
         },
         {
-            "question": "Which historical figure was known as the \"Virgin Queen\"?",
-            "answer": "Elizabeth I"
+            "question": "On which quiz show would you hear \"Is that your final answer?\"",
+            "answer": "Who Wants to Be a Millionaire?"
         },
         {
-            "question": "Which country is the smallest in South America by land area?",
-            "answer": "Suriname"
+            "question": "Which Pixar film features a lonely robot left to clean up Earth?",
+            "answer": "WALL-E"
         },
         {
-            "question": "Who played the role of Michael Corleone in \"The Godfather\"?",
-            "answer": "Al Pacino"
+            "question": "In which sport is the term \"bogey\" used?",
+            "answer": "Golf"
         },
         {
-            "question": "Who wrote the novel \"The Catcher in the Rye\"?",
-            "answer": "J.D. Salinger"
+            "question": "What is the fastest bird in the world?",
+            "answer": "Peregrine falcon"
         },
         {
-            "question": "What is the name of the currency used in Russia?",
-            "answer": "Rubles"
+            "question": "Who is the Greek goddess of wisdom?",
+            "answer": "Athena"
         },
         {
-            "question": "In which year did the Tiananmen Square protests occur?",
-            "answer": "1989"
+            "question": "Which Scottish city is known as the \"Granite City\"?",
+            "answer": "Aberdeen"
         },
         {
-            "question": "Who played the role of Neo in \"The Matrix\" films?",
-            "answer": "Keanu Reeves"
+            "question": "Which element has the chemical symbol K?",
+            "answer": "Potassium"
         },
         {
-            "question": "Who wrote the novel \"Ulysses\"?",
-            "answer": "James Joyce"
+            "question": "Who wrote \"The Hobbit\"?",
+            "answer": "J.R.R. Tolkien"
         },
         {
-            "question": "In which year was the first Harry Potter book published?",
-            "answer": "1997"
+            "question": "What is the next number in the sequence 2, 4, 8, 16?",
+            "answer": "32"
         },
         {
-            "question": "Who wrote the novel \"Wuthering Heights\"?",
-            "answer": "Emily Brontë"
+            "question": "What was Spain's currency before the euro?",
+            "answer": "Peseta"
         },
         {
-            "question": "What is the currency of Norway?",
-            "answer": "Krone"
+            "question": "Which band is known for the song \"Mr. Brightside\"?",
+            "answer": "The Killers"
         },
         {
-            "question": "In which year did the first man land on the moon?",
-            "answer": "1969"
+            "question": "Who played Marty McFly in \"Back to the Future\"?",
+            "answer": "Michael J. Fox"
+        },
+        {
+            "question": "In which country are the ruins of Pompeii?",
+            "answer": "Italy"
+        },
+        {
+            "question": "What is the name of our galaxy?",
+            "answer": "Milky Way"
+        },
+        {
+            "question": "Cavendish is a variety of which fruit?",
+            "answer": "Banana"
+        },
+        {
+            "question": "In which year did the Battle of Waterloo take place?",
+            "answer": "1815"
+        },
+        {
+            "question": "What colour jersey is worn by the leader of the Tour de France?",
+            "answer": "Yellow"
+        },
+        {
+            "question": "What does BBC stand for?",
+            "answer": "British Broadcasting Corporation"
+        },
+        {
+            "question": "What is the name of the board an artist mixes paints on?",
+            "answer": "Palette"
+        },
+        {
+            "question": "Which coffee chain has a green siren in its logo?",
+            "answer": "Starbucks"
+        },
+        {
+            "question": "Which Australian landmark has a roof shaped like sails?",
+            "answer": "Sydney Opera House"
+        },
+        {
+            "question": "Which 1997 film features a romance between Jack and Rose aboard a doomed ship?",
+            "answer": "Titanic"
+        },
+        {
+            "question": "Which Dickens novel begins \"It was the best of times, it was the worst of times\"?",
+            "answer": "A Tale of Two Cities"
+        },
+        {
+            "question": "What is the distance from the centre of a circle to its edge called?",
+            "answer": "Radius"
+        },
+        {
+            "question": "In which fictional town do the Simpsons live?",
+            "answer": "Springfield"
+        },
+        {
+            "question": "Who composed the music for \"Joseph and the Amazing Technicolor Dreamcoat\"?",
+            "answer": "Andrew Lloyd Webber"
+        },
+        {
+            "question": "Who led the Haitian Revolution until his capture by the French in 1802?",
+            "answer": "Toussaint Louverture"
+        },
+        {
+            "question": "Which dog breed is white with black spots?",
+            "answer": "Dalmatian"
+        },
+        {
+            "question": "Which noble gas is famous for its use in glowing advertising signs?",
+            "answer": "Neon"
+        },
+        {
+            "question": "What is it called when a player scores three goals in one match?",
+            "answer": "Hat-trick"
+        },
+        {
+            "question": "Which river flows through Prague?",
+            "answer": "Vltava"
+        },
+        {
+            "question": "Which English blue cheese is known as the \"King of English Cheeses\"?",
+            "answer": "Stilton"
+        },
+        {
+            "question": "Who was the first actor to play James Bond in the official film series?",
+            "answer": "Sean Connery"
+        },
+        {
+            "question": "What is the common name for the patella?",
+            "answer": "Kneecap"
+        },
+        {
+            "question": "Olympus Mons, the largest volcano in the solar system, is on which planet?",
+            "answer": "Mars"
+        },
+        {
+            "question": "Which snake-haired Gorgon was beheaded by Perseus?",
+            "answer": "Medusa"
+        },
+        {
+            "question": "What name is given to the long US-Soviet stand-off after 1945?",
+            "answer": "Cold War"
+        },
+        {
+            "question": "Who wrote \"The Jungle Book\"?",
+            "answer": "Rudyard Kipling"
+        },
+        {
+            "question": "What is the Japanese word for \"goodbye\"?",
+            "answer": "Sayonara"
+        },
+        {
+            "question": "Which ocean lies between Africa and Australia?",
+            "answer": "Indian Ocean"
+        },
+        {
+            "question": "Which Welsh singer is known for the song \"It's Not Unusual\"?",
+            "answer": "Tom Jones"
+        },
+        {
+            "question": "What is a baby deer called?",
+            "answer": "Fawn"
+        },
+        {
+            "question": "How many weeks are there in a year?",
+            "answer": "52"
+        },
+        {
+            "question": "What is the name of the snowman in \"Frozen\"?",
+            "answer": "Olaf"
+        },
+        {
+            "question": "In which bat-and-ball sport is the Ashes contested?",
+            "answer": "Cricket"
+        },
+        {
+            "question": "Who played Del Boy in \"Only Fools and Horses\"?",
+            "answer": "David Jason"
+        },
+        {
+            "question": "What does a barometer measure?",
+            "answer": "Atmospheric pressure"
+        },
+        {
+            "question": "What is the capital city of Canada?",
+            "answer": "Ottawa"
+        },
+        {
+            "question": "Which country did Britain fight in the 1982 Falklands War?",
+            "answer": "Argentina"
+        },
+        {
+            "question": "Who launched Facebook from his Harvard dorm room in 2004?",
+            "answer": "Mark Zuckerberg"
+        },
+        {
+            "question": "Which buttery sauce is served on eggs Benedict?",
+            "answer": "Hollandaise"
+        },
+        {
+            "question": "What is the name of Harry Potter's owl?",
+            "answer": "Hedwig"
+        },
+        {
+            "question": "On what date is St Patrick's Day?",
+            "answer": "17 March"
+        },
+        {
+            "question": "Which word game, invented by Alfred Butts, is played with lettered tiles?",
+            "answer": "Scrabble"
+        },
+        {
+            "question": "Which star pattern is known as \"the Hunter\"?",
+            "answer": "Orion"
+        },
+        {
+            "question": "What is the name of the French national anthem?",
+            "answer": "La Marseillaise"
+        },
+        {
+            "question": "Who directed the film \"Blade Runner\"?",
+            "answer": "Ridley Scott"
+        },
+        {
+            "question": "Which flower is the Netherlands famous for?",
+            "answer": "Tulip"
+        },
+        {
+            "question": "What is a third of 90?",
+            "answer": "30"
+        },
+        {
+            "question": "What did the Romans call London?",
+            "answer": "Londinium"
+        },
+        {
+            "question": "In which sport would you perform a slam dunk?",
+            "answer": "Basketball"
+        },
+        {
+            "question": "What is the hardest natural substance on Earth?",
+            "answer": "Diamond"
+        },
+        {
+            "question": "Which artist painted industrial scenes filled with \"matchstick men\"?",
+            "answer": "L.S. Lowry"
+        },
+        {
+            "question": "What is claustrophobia a fear of?",
+            "answer": "Enclosed spaces"
+        },
+        {
+            "question": "Who is the Greek god of the underworld?",
+            "answer": "Hades"
+        },
+        {
+            "question": "Majorca belongs to which group of islands?",
+            "answer": "Balearic Islands"
+        },
+        {
+            "question": "What is the currency of Indonesia?",
+            "answer": "Rupiah"
+        },
+        {
+            "question": "Which giant ape climbs the Empire State Building in a classic 1933 film?",
+            "answer": "King Kong"
+        },
+        {
+            "question": "Which jubilee, marking 70 years on the throne, was celebrated in 2022?",
+            "answer": "Platinum Jubilee"
+        },
+        {
+            "question": "How many strings does a violin have?",
+            "answer": "4"
+        },
+        {
+            "question": "Which Netflix drama starring Claire Foy and Olivia Colman follows the Royal Family?",
+            "answer": "The Crown"
+        },
+        {
+            "question": "What is the largest fish in the world?",
+            "answer": "Whale shark"
         },
         {
             "question": "Who wrote the novel \"Slaughterhouse-Five\"?",
             "answer": "Kurt Vonnegut"
         },
         {
+            "question": "Which spirit is the base of a margarita?",
+            "answer": "Tequila"
+        },
+        {
+            "question": "Which type of doctor specialises in the heart?",
+            "answer": "Cardiologist"
+        },
+        {
+            "question": "What is the bottom number of a fraction called?",
+            "answer": "Denominator"
+        },
+        {
+            "question": "Which country is known as the \"Land of a Thousand Lakes\"?",
+            "answer": "Finland"
+        },
+        {
+            "question": "Which legendary racehorse won at Aintree in 1973, 1974 and 1977?",
+            "answer": "Red Rum"
+        },
+        {
+            "question": "What name is given to the German bombing of British cities in 1940-41?",
+            "answer": "The Blitz"
+        },
+        {
+            "question": "Who played the Joker in \"The Dark Knight\"?",
+            "answer": "Heath Ledger"
+        },
+        {
+            "question": "What is the chemical symbol for silver?",
+            "answer": "Ag"
+        },
+        {
+            "question": "Which planet is known for its prominent ring system?",
+            "answer": "Saturn"
+        },
+        {
+            "question": "Which band is known for the song \"Wonderwall\"?",
+            "answer": "Oasis"
+        },
+        {
+            "question": "Which animal is known for its long neck and spots?",
+            "answer": "Giraffe"
+        },
+        {
+            "question": "Which river flows through Cairo?",
+            "answer": "Nile"
+        },
+        {
+            "question": "Which disciple betrayed Jesus?",
+            "answer": "Judas Iscariot"
+        },
+        {
+            "question": "Which bear came from \"darkest Peru\"?",
+            "answer": "Paddington"
+        },
+        {
+            "question": "What colour is an aircraft's \"black box\" flight recorder?",
+            "answer": "Orange"
+        },
+        {
+            "question": "Who was the UK's first female Prime Minister?",
+            "answer": "Margaret Thatcher"
+        },
+        {
+            "question": "Which nut is used to make Nutella?",
+            "answer": "Hazelnuts"
+        },
+        {
+            "question": "Which TV mystery series starred Angela Lansbury as Jessica Fletcher?",
+            "answer": "Murder, She Wrote"
+        },
+        {
+            "question": "Which Russian mountain range is said to divide Europe from Asia?",
+            "answer": "Ural Mountains"
+        },
+        {
+            "question": "How many sides does a pentagon have?",
+            "answer": "5"
+        },
+        {
+            "question": "Which Lin-Manuel Miranda musical tells the story of a US founding father?",
+            "answer": "Hamilton"
+        },
+        {
+            "question": "What is the name of Barbie's boyfriend?",
+            "answer": "Ken"
+        },
+        {
+            "question": "Which city hosted the 2024 Summer Olympics?",
+            "answer": "Paris"
+        },
+        {
+            "question": "Which bird fans out its colourful tail feathers to attract a mate?",
+            "answer": "Peacock"
+        },
+        {
+            "question": "What type of word describes a noun?",
+            "answer": "Adjective"
+        },
+        {
+            "question": "Hanoi is the capital of which country?",
+            "answer": "Vietnam"
+        },
+        {
+            "question": "What is the central part of an atom called?",
+            "answer": "Nucleus"
+        },
+        {
+            "question": "In which year did the Tiananmen Square protests occur?",
+            "answer": "1989"
+        },
+        {
+            "question": "Which anonymous street artist created \"Girl with Balloon\"?",
+            "answer": "Banksy"
+        },
+        {
+            "question": "Which 1993 film features a theme park full of cloned dinosaurs?",
+            "answer": "Jurassic Park"
+        },
+        {
+            "question": "Which Italian astronomer was put on trial for saying the Earth orbits the Sun?",
+            "answer": "Galileo Galilei"
+        },
+        {
+            "question": "What is the deepest ocean trench in the world?",
+            "answer": "Mariana Trench"
+        },
+        {
+            "question": "Which Greek hero performed twelve labours?",
+            "answer": "Heracles (accept Hercules)"
+        },
+        {
+            "question": "Which singer is known as the \"Queen of Soul\"?",
+            "answer": "Aretha Franklin"
+        },
+        {
+            "question": "Which plant is said to be lucky if it has four leaves?",
+            "answer": "Clover"
+        },
+        {
+            "question": "What is the main ingredient in guacamole?",
+            "answer": "Avocado"
+        },
+        {
+            "question": "In which sport do players sweep the ice in front of a sliding stone?",
+            "answer": "Curling"
+        },
+        {
+            "question": "Who played Basil Fawlty in \"Fawlty Towers\"?",
+            "answer": "John Cleese"
+        },
+        {
+            "question": "Who, with Tenzing Norgay, first climbed Mount Everest?",
+            "answer": "Edmund Hillary"
+        },
+        {
+            "question": "What is three quarters as a percentage?",
+            "answer": "75%"
+        },
+        {
+            "question": "In which city is the Golden Gate Bridge?",
+            "answer": "San Francisco"
+        },
+        {
+            "question": "Who wrote the novel \"Jane Eyre\"?",
+            "answer": "Charlotte Brontë"
+        },
+        {
+            "question": "Bronze is an alloy of copper and which other metal?",
+            "answer": "Tin"
+        },
+        {
+            "question": "What is the primary language spoken in Brazil?",
+            "answer": "Portuguese"
+        },
+        {
+            "question": "Which star sign is represented by a crab?",
+            "answer": "Cancer"
+        },
+        {
+            "question": "Which organ stores bile?",
+            "answer": "Gallbladder"
+        },
+        {
+            "question": "In which country was the car manufacturer Volvo founded?",
+            "answer": "Sweden"
+        },
+        {
+            "question": "What is a group of lions called?",
+            "answer": "Pride"
+        },
+        {
+            "question": "Which stop-motion film features Jack Skellington of Halloween Town?",
+            "answer": "The Nightmare Before Christmas"
+        },
+        {
+            "question": "How many shillings were there in a pound before decimalisation?",
+            "answer": "20"
+        },
+        {
+            "question": "What is the highest mountain in England?",
+            "answer": "Scafell Pike"
+        },
+        {
+            "question": "Which Scottish dish is made from sheep's offal, oatmeal and spices?",
+            "answer": "Haggis"
+        },
+        {
+            "question": "Which wizard was King Arthur's adviser?",
+            "answer": "Merlin"
+        },
+        {
+            "question": "Who was the first person to travel into space?",
+            "answer": "Yuri Gagarin"
+        },
+        {
+            "question": "Which band is known for the song \"Stairway to Heaven\"?",
+            "answer": "Led Zeppelin"
+        },
+        {
+            "question": "What is the name of the fairy in \"Peter Pan\"?",
+            "answer": "Tinker Bell"
+        },
+        {
+            "question": "At what temperature in degrees Fahrenheit does water freeze?",
+            "answer": "32"
+        },
+        {
+            "question": "On what surface is the French Open played?",
+            "answer": "Clay"
+        },
+        {
+            "question": "In which country are the ruins of Petra?",
+            "answer": "Jordan"
+        },
+        {
+            "question": "Which London gallery is housed in a former power station?",
+            "answer": "Tate Modern"
+        },
+        {
+            "question": "What is the distance around the edge of a circle called?",
+            "answer": "Circumference"
+        },
+        {
+            "question": "Who directed the film \"The Godfather\"?",
+            "answer": "Francis Ford Coppola"
+        },
+        {
+            "question": "Which character in \"Friends\" was played by Jennifer Aniston?",
+            "answer": "Rachel Green"
+        },
+        {
+            "question": "Which Japanese company makes the Switch games console?",
+            "answer": "Nintendo"
+        },
+        {
+            "question": "Which egg-laying mammal has a bill like a duck?",
+            "answer": "Platypus"
+        },
+        {
+            "question": "Which river flows through Rome?",
+            "answer": "Tiber"
+        },
+        {
+            "question": "In which year did the Spanish Civil War begin?",
+            "answer": "1936"
+        },
+        {
+            "question": "What does ASAP stand for?",
+            "answer": "As soon as possible"
+        },
+        {
+            "question": "Which meat makes a shepherd's pie different from a cottage pie?",
+            "answer": "Lamb"
+        },
+        {
+            "question": "Who wrote \"Robinson Crusoe\"?",
+            "answer": "Daniel Defoe"
+        },
+        {
+            "question": "What is a violently spinning column of air that touches the ground called?",
+            "answer": "Tornado"
+        },
+        {
+            "question": "What is the capital city of Morocco?",
+            "answer": "Rabat"
+        },
+        {
+            "question": "Which 1984 comedy follows a team of paranormal investigators in New York?",
+            "answer": "Ghostbusters"
+        },
+        {
+            "question": "Which Jamaican sprinter set the 100m world record of 9.58 seconds in 2009?",
+            "answer": "Usain Bolt"
+        },
+        {
+            "question": "Which planet has a moon named Oberon?",
+            "answer": "Uranus"
+        },
+        {
+            "question": "What is the name of the largest bone in the human arm?",
+            "answer": "Humerus"
+        },
+        {
+            "question": "How many inches are there in a foot?",
+            "answer": "12"
+        },
+        {
+            "question": "Which Macedonian king was tutored by Aristotle?",
+            "answer": "Alexander the Great"
+        },
+        {
+            "question": "In which English county is Stonehenge?",
+            "answer": "Wiltshire"
+        },
+        {
+            "question": "What is the process by which green plants make food using sunlight?",
+            "answer": "Photosynthesis"
+        },
+        {
+            "question": "Which day of the week is named after the Norse god of thunder?",
+            "answer": "Thursday"
+        },
+        {
+            "question": "Which artist is known for the song \"Billie Jean\"?",
+            "answer": "Michael Jackson"
+        },
+        {
+            "question": "Who played the title role in \"Mrs. Doubtfire\"?",
+            "answer": "Robin Williams"
+        },
+        {
+            "question": "What is the atomic number of oxygen?",
+            "answer": "8"
+        },
+        {
+            "question": "Darjeeling is a type of which drink?",
+            "answer": "Tea"
+        },
+        {
+            "question": "Who painted \"Starry Night\"?",
+            "answer": "Vincent van Gogh"
+        },
+        {
+            "question": "What is a word made by rearranging the letters of another word called?",
+            "answer": "Anagram"
+        },
+        {
+            "question": "Niagara Falls lies on the border of which two countries?",
+            "answer": "Canada and the USA"
+        },
+        {
+            "question": "In which sport is the term \"scrum\" used?",
+            "answer": "Rugby"
+        },
+        {
+            "question": "What is the name of Peppa Pig's little brother?",
+            "answer": "George"
+        },
+        {
+            "question": "Who became South Africa's first President after apartheid?",
+            "answer": "Nelson Mandela"
+        },
+        {
+            "question": "Who wrote \"The Gruffalo\"?",
+            "answer": "Julia Donaldson"
+        },
+        {
+            "question": "What kind of animal is a Clydesdale?",
+            "answer": "Horse"
+        },
+        {
+            "question": "What is the currency of China?",
+            "answer": "Yuan (accept Renminbi)"
+        },
+        {
+            "question": "How many dwarfs does Snow White live with?",
+            "answer": "7"
+        },
+        {
+            "question": "Which Indian city was formerly known as Bombay?",
+            "answer": "Mumbai"
+        },
+        {
+            "question": "Which famous icy body returns to the inner solar system roughly every 76 years?",
+            "answer": "Halley's Comet"
+        },
+        {
+            "question": "Which music festival is held at Worthy Farm?",
+            "answer": "Glastonbury"
+        },
+        {
+            "question": "What is the chemical formula for table salt?",
+            "answer": "NaCl"
+        },
+        {
+            "question": "Which spiky tropical fruit is famous for its strong smell?",
+            "answer": "Durian"
+        },
+        {
+            "question": "Who is the longest-reigning monarch in British history?",
+            "answer": "Elizabeth II"
+        },
+        {
+            "question": "Which Argentine footballer captained his country to World Cup victory in 2022?",
+            "answer": "Lionel Messi"
+        },
+        {
+            "question": "What is the Roman numeral for 100?",
+            "answer": "C"
+        },
+        {
+            "question": "What colour are the stars on the flag of the European Union?",
+            "answer": "Yellow (accept gold)"
+        },
+        {
+            "question": "In \"The Hitchhiker's Guide to the Galaxy\", what is the answer to everything?",
+            "answer": "42"
+        },
+        {
+            "question": "Who played the boxer Rocky Balboa?",
+            "answer": "Sylvester Stallone"
+        },
+        {
+            "question": "What is a baby kangaroo called?",
+            "answer": "Joey"
+        },
+        {
+            "question": "Which puzzle is a cube with coloured faces that you twist to solve?",
+            "answer": "Rubik's Cube"
+        },
+        {
+            "question": "What does a milliner make?",
+            "answer": "Hats"
+        },
+        {
+            "question": "What is the holy book of Islam?",
+            "answer": "Quran"
+        },
+        {
+            "question": "Which ITV talent show began in 2007 with Simon Cowell as a judge?",
+            "answer": "Britain's Got Talent"
+        },
+        {
+            "question": "In which part of the body are the quadriceps muscles?",
+            "answer": "Thigh"
+        },
+        {
+            "question": "Which band is known for the song \"Livin' on a Prayer\"?",
+            "answer": "Bon Jovi"
+        },
+        {
+            "question": "Which scientist is said to have been inspired by a falling apple?",
+            "answer": "Isaac Newton"
+        },
+        {
+            "question": "What is the capital city of Kenya?",
+            "answer": "Nairobi"
+        },
+        {
+            "question": "How many holes are there on a standard golf course?",
+            "answer": "18"
+        },
+        {
+            "question": "Which nurse was known as \"The Lady with the Lamp\"?",
+            "answer": "Florence Nightingale"
+        },
+        {
+            "question": "Which 1984 film features the wise mentor Mr. Miyagi?",
+            "answer": "The Karate Kid"
+        },
+        {
+            "question": "Who designed St Paul's Cathedral in London?",
+            "answer": "Christopher Wren"
+        },
+        {
+            "question": "Who wrote the novel \"The Catcher in the Rye\"?",
+            "answer": "J.D. Salinger"
+        },
+        {
+            "question": "Which sweet treat is made by spinning melted sugar into fine threads?",
+            "answer": "Candyfloss"
+        },
+        {
+            "question": "What is the highest mountain in the UK?",
+            "answer": "Ben Nevis"
+        },
+        {
+            "question": "Which plant is a national symbol of Ireland?",
+            "answer": "Shamrock"
+        },
+        {
+            "question": "Which ballroom dance in three-four time is associated with Vienna?",
+            "answer": "Waltz"
+        },
+        {
+            "question": "What is 4 cubed?",
+            "answer": "64"
+        },
+        {
+            "question": "Who was the first woman to fly solo across the Atlantic?",
+            "answer": "Amelia Earhart"
+        },
+        {
+            "question": "Which planet is third from the Sun?",
+            "answer": "Earth"
+        },
+        {
+            "question": "What kind of creature is Shrek?",
+            "answer": "Ogre"
+        },
+        {
+            "question": "Which country hosted the 2026 Winter Olympics?",
+            "answer": "Italy"
+        },
+        {
+            "question": "What is a person from Manchester called?",
+            "answer": "Mancunian"
+        },
+        {
+            "question": "Which river flows through Cologne?",
+            "answer": "Rhine"
+        },
+        {
+            "question": "A substance with a pH below 7 is called what?",
+            "answer": "Acid"
+        },
+        {
+            "question": "Who is the Greek goddess of love?",
+            "answer": "Aphrodite"
+        },
+        {
+            "question": "What is the currency of Russia?",
+            "answer": "Rouble"
+        },
+        {
+            "question": "Which quiz show is famous for its black leather chair?",
+            "answer": "Mastermind"
+        },
+        {
+            "question": "In which year was the American Declaration of Independence adopted?",
+            "answer": "1776"
+        },
+        {
+            "question": "Who invented the World Wide Web?",
+            "answer": "Tim Berners-Lee"
+        },
+        {
+            "question": "Who provided the voice of Darth Vader in the \"Star Wars\" films?",
+            "answer": "James Earl Jones"
+        },
+        {
+            "question": "What is the largest species of lizard?",
+            "answer": "Komodo dragon"
+        },
+        {
+            "question": "Which African country has the most pyramids?",
+            "answer": "Sudan"
+        },
+        {
+            "question": "What name is given to a painting made on wet plaster?",
+            "answer": "Fresco"
+        },
+        {
+            "question": "Who wrote \"The Adventures of Tom Sawyer\"?",
+            "answer": "Mark Twain"
+        },
+        {
+            "question": "How many zeros are there in one million?",
+            "answer": "6"
+        },
+        {
+            "question": "Which herb is the main ingredient in tabbouleh?",
+            "answer": "Parsley"
+        },
+        {
+            "question": "Which artist is known for the song \"Purple Rain\"?",
+            "answer": "Prince"
+        },
+        {
+            "question": "In which sport is a shuttlecock used?",
+            "answer": "Badminton"
+        },
+        {
+            "question": "Which red protein in the blood carries oxygen?",
+            "answer": "Haemoglobin"
+        },
+        {
+            "question": "Which country is known as the \"Land of Fire and Ice\"?",
+            "answer": "Iceland"
+        },
+        {
+            "question": "What is the study of weather called?",
+            "answer": "Meteorology"
+        },
+        {
+            "question": "What does the Latin phrase \"carpe diem\" mean?",
+            "answer": "Seize the day"
+        },
+        {
+            "question": "Who directed the 1960 film \"Psycho\"?",
+            "answer": "Alfred Hitchcock"
+        },
+        {
+            "question": "Which English king had six wives?",
+            "answer": "Henry VIII"
+        },
+        {
+            "question": "Which pink wading bird often stands on one leg?",
+            "answer": "Flamingo"
+        },
+        {
+            "question": "What is the name of the fictional detective created by Arthur Conan Doyle?",
+            "answer": "Sherlock Holmes"
+        },
+        {
+            "question": "In the Bible, who killed the giant Goliath?",
+            "answer": "David"
+        },
+        {
+            "question": "In which city is the Christ the Redeemer statue?",
+            "answer": "Rio de Janeiro"
+        },
+        {
+            "question": "Which member of the Simpson family plays the saxophone?",
+            "answer": "Lisa"
+        },
+        {
+            "question": "Which cold Spanish soup is made from tomatoes, peppers and cucumber?",
+            "answer": "Gazpacho"
+        },
+        {
+            "question": "Who was the first man to walk on the Moon?",
+            "answer": "Neil Armstrong"
+        },
+        {
+            "question": "In chess, which piece moves in an L-shape?",
+            "answer": "Knight"
+        },
+        {
+            "question": "How many events are there in a decathlon?",
+            "answer": "10"
+        },
+        {
+            "question": "In which musical do the Jets and the Sharks feud?",
+            "answer": "West Side Story"
+        },
+        {
+            "question": "What is the largest lake in Africa?",
+            "answer": "Lake Victoria"
+        },
+        {
+            "question": "Which teenage girl kept a famous diary while hiding in Amsterdam?",
+            "answer": "Anne Frank"
+        },
+        {
+            "question": "Who played Mary Poppins in the 1964 film?",
+            "answer": "Julie Andrews"
+        },
+        {
+            "question": "Which house is Harry Potter sorted into?",
+            "answer": "Gryffindor"
+        },
+        {
+            "question": "What is 81 divided by 3?",
+            "answer": "27"
+        },
+        {
+            "question": "Which element has the chemical symbol Fe?",
+            "answer": "Iron"
+        },
+        {
+            "question": "On what date is Bonfire Night?",
+            "answer": "5 November"
+        },
+        {
+            "question": "Which US state is made up entirely of islands?",
+            "answer": "Hawaii"
+        },
+        {
+            "question": "What is the Japanese art of growing miniature trees called?",
+            "answer": "Bonsai"
+        },
+        {
+            "question": "What does a Venus flytrap catch and eat?",
+            "answer": "Insects (accept spiders)"
+        },
+        {
+            "question": "Brie cheese comes from which country?",
+            "answer": "France"
+        },
+        {
+            "question": "Which band is known for the song \"Paint It Black\"?",
+            "answer": "The Rolling Stones"
+        },
+        {
+            "question": "In which year was the United Nations founded?",
+            "answer": "1945"
+        },
+        {
+            "question": "Which Northamptonshire circuit hosts the British Grand Prix?",
+            "answer": "Silverstone"
+        },
+        {
+            "question": "What is the capital city of New Zealand?",
+            "answer": "Wellington"
+        },
+        {
+            "question": "Who opened a box that released all the evils into the world?",
+            "answer": "Pandora"
+        },
+        {
+            "question": "Which Pixar film features a rat who dreams of becoming a chef?",
+            "answer": "Ratatouille"
+        },
+        {
+            "question": "Who wrote the novel \"Moby-Dick\"?",
+            "answer": "Herman Melville"
+        },
+        {
+            "question": "Captain Kirk commands the starship Enterprise in which series?",
+            "answer": "Star Trek"
+        },
+        {
+            "question": "What is the currency of Malaysia?",
+            "answer": "Ringgit"
+        },
+        {
+            "question": "The angles in a triangle add up to how many degrees?",
+            "answer": "180"
+        },
+        {
+            "question": "Which Italian car manufacturer has a prancing horse as its logo?",
+            "answer": "Ferrari"
+        },
+        {
+            "question": "Which river flows through Glasgow?",
+            "answer": "Clyde"
+        },
+        {
+            "question": "What was Nelson's flagship at the Battle of Trafalgar?",
+            "answer": "HMS Victory"
+        },
+        {
+            "question": "What is the largest organ in the human body?",
+            "answer": "Skin"
+        },
+        {
+            "question": "What name is given to molten rock beneath the Earth's surface?",
+            "answer": "Magma"
+        },
+        {
+            "question": "How many players does a basketball team have on court?",
+            "answer": "5"
+        },
+        {
+            "question": "What is a word that reads the same backwards as forwards called?",
+            "answer": "Palindrome"
+        },
+        {
+            "question": "Who is the lead singer of U2?",
+            "answer": "Bono"
+        },
+        {
+            "question": "Who played Wolverine in the \"X-Men\" films?",
+            "answer": "Hugh Jackman"
+        },
+        {
+            "question": "Which mountain range runs down the west coast of South America?",
+            "answer": "Andes"
+        },
+        {
+            "question": "Which nursery rhyme character sat on a wall and had a great fall?",
+            "answer": "Humpty Dumpty"
+        },
+        {
+            "question": "Which animal is known as the \"King of the Jungle\"?",
+            "answer": "Lion"
+        },
+        {
+            "question": "Which Danish company makes plastic building bricks?",
+            "answer": "Lego"
+        },
+        {
+            "question": "Which Chinese emperor was buried with the Terracotta Army?",
+            "answer": "Qin Shi Huang"
+        },
+        {
+            "question": "What is the next prime number after 7?",
+            "answer": "11"
+        },
+        {
+            "question": "Which space station has had people living aboard continuously since 2000?",
+            "answer": "International Space Station"
+        },
+        {
+            "question": "In which country are the ruins of Carthage?",
+            "answer": "Tunisia"
+        },
+        {
+            "question": "What type of pastry is used to make profiteroles?",
+            "answer": "Choux pastry"
+        },
+        {
+            "question": "Which mythical bird is reborn from its own ashes?",
+            "answer": "Phoenix"
+        },
+        {
+            "question": "What is the name of Dorothy's dog in \"The Wizard of Oz\"?",
+            "answer": "Toto"
+        },
+        {
+            "question": "In which sport would you perform a googly?",
+            "answer": "Cricket"
+        },
+        {
+            "question": "Which band is known for the song \"Bohemian Rhapsody\"?",
+            "answer": "Queen"
+        },
+        {
+            "question": "Who wrote \"Gulliver's Travels\"?",
+            "answer": "Jonathan Swift"
+        },
+        {
+            "question": "Which London bridge opens to let tall ships pass through?",
+            "answer": "Tower Bridge"
+        },
+        {
+            "question": "Who led the suffragette movement in Britain?",
+            "answer": "Emmeline Pankhurst"
+        },
+        {
+            "question": "What is the name of the UK's central bank?",
+            "answer": "Bank of England"
+        },
+        {
+            "question": "How many hearts does an octopus have?",
+            "answer": "3"
+        },
+        {
+            "question": "Which language is mainly spoken in the Canadian province of Quebec?",
+            "answer": "French"
+        },
+        {
+            "question": "In what unit is frequency measured?",
+            "answer": "Hertz"
+        },
+        {
+            "question": "Which 1990 film stars Macaulay Culkin as Kevin McCallister?",
+            "answer": "Home Alone"
+        },
+        {
+            "question": "What is the name of the world's largest rainforest?",
+            "answer": "Amazon"
+        },
+        {
+            "question": "Who painted \"Guernica\"?",
+            "answer": "Pablo Picasso"
+        },
+        {
+            "question": "What is 25% of 80?",
+            "answer": "20"
+        },
+        {
+            "question": "Which expensive spice comes from the crocus flower?",
+            "answer": "Saffron"
+        },
+        {
+            "question": "In which year did the Soviet Union collapse?",
+            "answer": "1991"
+        },
+        {
+            "question": "What is a three-line Japanese poem called?",
+            "answer": "Haiku (accept senryu)"
+        },
+        {
+            "question": "Which composer was almost completely deaf when his Ninth Symphony premiered in 1824?",
+            "answer": "Ludwig van Beethoven"
+        },
+        {
+            "question": "What is the name of the Doctor's time machine in \"Doctor Who\"?",
+            "answer": "TARDIS"
+        },
+        {
+            "question": "Which Scandinavian country is famous for its fjords?",
+            "answer": "Norway"
+        },
+        {
+            "question": "Which planet is farthest from the Sun?",
+            "answer": "Neptune"
+        },
+        {
+            "question": "Who is the Greek god of war?",
+            "answer": "Ares"
+        },
+        {
+            "question": "Who played Rick Blaine in \"Casablanca\"?",
+            "answer": "Humphrey Bogart"
+        },
+        {
+            "question": "What is the currency of Switzerland?",
+            "answer": "Swiss franc"
+        },
+        {
+            "question": "Which Chinese communist leader was known as \"Chairman\"?",
+            "answer": "Mao Zedong"
+        },
+        {
+            "question": "What does DIY stand for?",
+            "answer": "Do it yourself"
+        },
+        {
+            "question": "What name is given to an animal with a backbone?",
+            "answer": "Vertebrate"
+        },
+        {
+            "question": "What is the capital city of Egypt?",
+            "answer": "Cairo"
+        },
+        {
+            "question": "How many is a baker's dozen?",
+            "answer": "13"
+        },
+        {
+            "question": "Who wrote the novel \"The Picture of Dorian Gray\"?",
+            "answer": "Oscar Wilde"
+        },
+        {
+            "question": "Which tiny particle carries a negative electric charge?",
+            "answer": "Electron"
+        },
+        {
+            "question": "What is the main ingredient in pesto?",
+            "answer": "Basil"
+        },
+        {
+            "question": "In which sport is the Davis Cup contested?",
+            "answer": "Tennis"
+        },
+        {
+            "question": "Which word-guessing game involves adding to a stick figure for each wrong letter?",
+            "answer": "Hangman"
+        },
+        {
+            "question": "Which English king was executed in 1649?",
+            "answer": "Charles I"
+        },
+        {
+            "question": "Which band is known for the song \"Hotel California\"?",
+            "answer": "Eagles"
+        },
+        {
+            "question": "Which river flows through Paris?",
+            "answer": "Seine"
+        },
+        {
+            "question": "Which Scottish hero is the subject of the film \"Braveheart\"?",
+            "answer": "William Wallace"
+        },
+        {
+            "question": "Who is Scooby-Doo's best friend?",
+            "answer": "Shaggy"
+        },
+        {
+            "question": "Which photo-sharing app was bought by Facebook in 2012?",
+            "answer": "Instagram"
+        },
+        {
+            "question": "What is a group of owls called?",
+            "answer": "Parliament"
+        },
+        {
+            "question": "Which star sign is represented by a set of scales?",
+            "answer": "Libra"
+        },
+        {
+            "question": "Which Shakespeare play features three witches?",
+            "answer": "Macbeth"
+        },
+        {
+            "question": "Which country is the largest producer of coffee in the world?",
+            "answer": "Brazil"
+        },
+        {
+            "question": "Which brothers made the first powered aeroplane flight in 1903?",
+            "answer": "The Wright brothers"
+        },
+        {
+            "question": "What is the name of the Islamic holy month of fasting?",
+            "answer": "Ramadan"
+        },
+        {
+            "question": "How many sides does a hexagon have?",
+            "answer": "6"
+        },
+        {
+            "question": "Which coloured ball is worth the most points in snooker?",
+            "answer": "Black"
+        },
+        {
+            "question": "Which force keeps the Moon in orbit around the Earth?",
+            "answer": "Gravity"
+        },
+        {
+            "question": "Which city is known as the \"Eternal City\"?",
+            "answer": "Rome"
+        },
+        {
+            "question": "What is the chemical symbol for copper?",
+            "answer": "Cu"
+        },
+        {
+            "question": "Which instrument is Yo-Yo Ma famous for playing?",
+            "answer": "Cello"
+        },
+        {
+            "question": "Who played Willy Wonka in the 1971 film?",
+            "answer": "Gene Wilder"
+        },
+        {
+            "question": "Which part of a plant absorbs water from the soil?",
+            "answer": "Roots"
+        },
+        {
+            "question": "In which year did the D-Day landings take place?",
+            "answer": "1944"
+        },
+        {
+            "question": "What is the name of Antony Gormley's giant steel sculpture in Gateshead?",
+            "answer": "Angel of the North"
+        },
+        {
+            "question": "Who wrote the \"Famous Five\" books?",
+            "answer": "Enid Blyton"
+        },
+        {
+            "question": "Which period drama follows the aristocratic Crawley family?",
+            "answer": "Downton Abbey"
+        },
+        {
+            "question": "What does a sommelier specialise in?",
+            "answer": "Wine"
+        },
+        {
+            "question": "Which type of blood cell fights infection?",
+            "answer": "White blood cells"
+        },
+        {
+            "question": "What do Americans call crisps?",
+            "answer": "Chips"
+        },
+        {
+            "question": "What is 99 doubled?",
+            "answer": "198"
+        },
+        {
+            "question": "Kathmandu is the capital of which country?",
+            "answer": "Nepal"
+        },
+        {
+            "question": "Who was the last Tsar of Russia?",
+            "answer": "Nicholas II"
+        },
+        {
+            "question": "What is the largest land animal?",
+            "answer": "African elephant"
+        },
+        {
+            "question": "In which sport is the term \"chukkas\" used?",
+            "answer": "Polo"
+        },
+        {
+            "question": "Who directed \"The Lord of the Rings\" film trilogy?",
+            "answer": "Peter Jackson"
+        },
+        {
+            "question": "Which artist is known for the song \"Rocket Man\"?",
+            "answer": "Elton John"
+        },
+        {
+            "question": "What is the Christian season leading up to Christmas called?",
+            "answer": "Advent"
+        },
+        {
+            "question": "Which element is the second most abundant in the universe?",
+            "answer": "Helium"
+        },
+        {
+            "question": "Which author created James Bond?",
+            "answer": "Ian Fleming"
+        },
+        {
+            "question": "Which large island nation lies off the south-east coast of Africa?",
+            "answer": "Madagascar"
+        },
+        {
+            "question": "Which Greek philosopher was Plato's teacher?",
+            "answer": "Socrates"
+        },
+        {
+            "question": "What is the name for the huge explosion of a dying star?",
+            "answer": "Supernova"
+        },
+        {
+            "question": "Which video game plumber wears a red cap with an \"M\" on it?",
+            "answer": "Mario"
+        },
+        {
+            "question": "In which sitcom does physicist Sheldon Cooper share a flat with Leonard Hofstadter?",
+            "answer": "The Big Bang Theory"
+        },
+        {
+            "question": "Which fruit is most commonly used to make marmalade?",
+            "answer": "Oranges"
+        },
+        {
+            "question": "Which Spanish football club plays at the Santiago Bernabéu?",
+            "answer": "Real Madrid"
+        },
+        {
+            "question": "What is the currency of Mexico?",
+            "answer": "Peso"
+        },
+        {
+            "question": "Which country was formerly known as Siam?",
+            "answer": "Thailand"
+        },
+        {
+            "question": "Which boy band was Harry Styles a member of?",
+            "answer": "One Direction"
+        },
+        {
+            "question": "Who played Neo in \"The Matrix\"?",
+            "answer": "Keanu Reeves"
+        },
+        {
+            "question": "Who was the first Roman emperor?",
+            "answer": "Augustus (accept Octavian)"
+        },
+        {
+            "question": "How many pints are there in a gallon?",
+            "answer": "8"
+        },
+        {
+            "question": "What is the national bird of New Zealand?",
+            "answer": "Kiwi"
+        },
+        {
+            "question": "Who wrote the novel \"Dracula\"?",
+            "answer": "Bram Stoker"
+        },
+        {
+            "question": "What does VAT stand for?",
+            "answer": "Value Added Tax"
+        },
+        {
+            "question": "Which river carved out the Grand Canyon?",
+            "answer": "Colorado River"
+        },
+        {
+            "question": "What name is given to a powerful tropical storm in the Atlantic?",
+            "answer": "Hurricane"
+        },
+        {
+            "question": "What is the smallest planet in our solar system?",
+            "answer": "Mercury"
+        },
+        {
+            "question": "Who is the one-eyed chief god of Norse mythology?",
+            "answer": "Odin"
+        },
+        {
+            "question": "Which Scottish town is known as the \"Home of Golf\"?",
+            "answer": "St Andrews"
+        },
+        {
+            "question": "In which year did the French Revolution begin?",
+            "answer": "1789"
+        },
+        {
+            "question": "What colour do you get by mixing blue and yellow paint?",
+            "answer": "Green"
+        },
+        {
+            "question": "What is the name of the pub in \"Coronation Street\"?",
+            "answer": "The Rovers Return"
+        },
+        {
+            "question": "Which is the only Wonder of the Ancient World still standing?",
+            "answer": "Great Pyramid of Giza"
+        },
+        {
+            "question": "Which gland in the neck helps control metabolism?",
+            "answer": "Thyroid"
+        },
+        {
+            "question": "What is a baby goat called?",
+            "answer": "Kid"
+        },
+        {
+            "question": "Goulash is a traditional dish from which country?",
+            "answer": "Hungary"
+        },
+        {
+            "question": "Which 1994 Disney film features a character named Simba?",
+            "answer": "The Lion King"
+        },
+        {
+            "question": "What is 17 plus 26?",
+            "answer": "43"
+        },
+        {
+            "question": "Which band is known for the song \"Smells Like Teen Spirit\"?",
+            "answer": "Nirvana"
+        },
+        {
+            "question": "Which disease caused the Black Death?",
+            "answer": "Bubonic plague"
+        },
+        {
+            "question": "What is the capital city of Peru?",
+            "answer": "Lima"
+        },
+        {
+            "question": "Which Italian word can mean both \"hello\" and \"goodbye\"?",
+            "answer": "Ciao"
+        },
+        {
+            "question": "Which sportswear brand is known for its three stripes?",
+            "answer": "Adidas"
+        },
+        {
+            "question": "Who wrote \"Charlie and the Chocolate Factory\"?",
+            "answer": "Roald Dahl"
+        },
+        {
+            "question": "How many players are there in a rugby union team?",
+            "answer": "15"
+        },
+        {
+            "question": "Which wedding anniversary is celebrated after 50 years?",
+            "answer": "Golden"
+        },
+        {
+            "question": "Which flower is worn in the UK to mark Remembrance?",
+            "answer": "Poppy"
+        },
+        {
+            "question": "Which sea is so salty that people can float on it easily?",
+            "answer": "Dead Sea"
+        },
+        {
+            "question": "Who played Jack Sparrow in the \"Pirates of the Caribbean\" films?",
+            "answer": "Johnny Depp"
+        },
+        {
+            "question": "What was the name of the first dog to orbit the Earth?",
+            "answer": "Laika"
+        },
+        {
+            "question": "Which US president resigned over the Watergate scandal?",
+            "answer": "Richard Nixon"
+        },
+        {
+            "question": "What is the name of the bowl-shaped pan used in Chinese cooking?",
+            "answer": "Wok"
+        },
+        {
+            "question": "What does the Richter scale measure?",
+            "answer": "Earthquakes"
+        },
+        {
+            "question": "Which cartoon rabbit's catchphrase is \"What's up, Doc?\"",
+            "answer": "Bugs Bunny"
+        },
+        {
+            "question": "What did the Greeks use to sneak their soldiers into Troy?",
+            "answer": "Wooden horse (accept Trojan horse)"
+        },
+        {
+            "question": "Which country is known as the \"Land of the Rising Sun\"?",
+            "answer": "Japan"
+        },
+        {
+            "question": "What is the longest side of a right-angled triangle called?",
+            "answer": "Hypotenuse"
+        },
+        {
+            "question": "Which fictional Belgian detective is famous for his \"little grey cells\"?",
+            "answer": "Hercule Poirot"
+        },
+        {
+            "question": "In ten-pin bowling, what is knocking down every pin with your first ball called?",
+            "answer": "Strike"
+        },
+        {
+            "question": "What kind of animal is a gecko?",
+            "answer": "Lizard (accept reptile)"
+        },
+        {
+            "question": "What is British slang for a pound?",
+            "answer": "Quid (accept nicker)"
+        },
+        {
+            "question": "Who led India's nonviolent campaign for independence from Britain?",
+            "answer": "Mahatma Gandhi"
+        },
+        {
+            "question": "In \"Back to the Future\", which car is turned into a time machine?",
+            "answer": "DeLorean"
+        },
+        {
+            "question": "In which city is the CN Tower?",
+            "answer": "Toronto"
+        },
+        {
+            "question": "What is the name of the bone commonly called the collarbone?",
+            "answer": "Clavicle"
+        },
+        {
+            "question": "Which group won the Eurovision Song Contest in 1974 with \"Waterloo\"?",
+            "answer": "ABBA"
+        },
+        {
             "question": "Who painted the ceiling of the Sistine Chapel?",
             "answer": "Michelangelo"
+        },
+        {
+            "question": "Which cold sauce is made from egg yolks, oil and vinegar or lemon juice?",
+            "answer": "Mayonnaise"
+        },
+        {
+            "question": "What is the chemical symbol for tungsten?",
+            "answer": "W"
+        },
+        {
+            "question": "Who wrote the novel \"To Kill a Mockingbird\"?",
+            "answer": "Harper Lee"
+        },
+        {
+            "question": "Which planet was reclassified as a dwarf planet in 2006?",
+            "answer": "Pluto"
+        },
+        {
+            "question": "Who was known as the \"Maid of Orléans\"?",
+            "answer": "Joan of Arc"
+        },
+        {
+            "question": "What is the largest continent?",
+            "answer": "Asia"
+        },
+        {
+            "question": "In which year was the first modern Olympic Games held?",
+            "answer": "1896"
+        },
+        {
+            "question": "Who played Harry Potter in the films?",
+            "answer": "Daniel Radcliffe"
+        },
+        {
+            "question": "Which Channel 4 show has letters and numbers rounds against a 30-second clock?",
+            "answer": "Countdown"
+        },
+        {
+            "question": "What is the American name for noughts and crosses?",
+            "answer": "Tic-tac-toe"
+        },
+        {
+            "question": "In the Bible, who was swallowed by a great fish?",
+            "answer": "Jonah"
+        },
+        {
+            "question": "How many feet are there in a yard?",
+            "answer": "3"
+        },
+        {
+            "question": "Who was the Fab Four's drummer?",
+            "answer": "Ringo Starr"
+        },
+        {
+            "question": "What is the capital city of Argentina?",
+            "answer": "Buenos Aires"
+        },
+        {
+            "question": "What do koalas mainly eat?",
+            "answer": "Eucalyptus leaves"
+        },
+        {
+            "question": "Which Scottish king defeated the English at Bannockburn in 1314?",
+            "answer": "Robert the Bruce"
+        },
+        {
+            "question": "Who co-founded Apple with Steve Wozniak and later unveiled the iPhone?",
+            "answer": "Steve Jobs"
+        },
+        {
+            "question": "Which country is known for the dance called the flamenco?",
+            "answer": "Spain"
+        },
+        {
+            "question": "Who directed the film \"The Shawshank Redemption\"?",
+            "answer": "Frank Darabont"
+        },
+        {
+            "question": "Which river flows through London?",
+            "answer": "Thames"
+        },
+        {
+            "question": "In which sport would you perform a triple axel?",
+            "answer": "Figure skating"
+        },
+        {
+            "question": "Which vegetable is the main ingredient of coleslaw?",
+            "answer": "Cabbage"
+        },
+        {
+            "question": "What is a word that means the opposite of another word called?",
+            "answer": "Antonym"
+        },
+        {
+            "question": "Who wrote the poem \"The Raven\"?",
+            "answer": "Edgar Allan Poe"
+        },
+        {
+            "question": "What is a region of space that not even light can escape called?",
+            "answer": "Black hole"
+        },
+        {
+            "question": "What is the highest mountain in Africa?",
+            "answer": "Kilimanjaro"
+        },
+        {
+            "question": "Which Roman leader was assassinated on the Ides of March?",
+            "answer": "Julius Caesar"
+        },
+        {
+            "question": "Which band released the album \"Rumours\"?",
+            "answer": "Fleetwood Mac"
+        },
+        {
+            "question": "What is 120 divided by 5?",
+            "answer": "24"
+        },
+        {
+            "question": "In which 1986 film does Tom Cruise play a fighter pilot nicknamed Maverick?",
+            "answer": "Top Gun"
+        },
+        {
+            "question": "Which red-breasted bird often appears on British Christmas cards?",
+            "answer": "Robin"
+        },
+        {
+            "question": "Which US state is known as the \"Sunshine State\"?",
+            "answer": "Florida"
+        },
+        {
+            "question": "What is the hardest substance in the human body?",
+            "answer": "Tooth enamel"
+        },
+        {
+            "question": "Who is the Greek goddess of victory?",
+            "answer": "Nike"
+        },
+        {
+            "question": "How many metres is one lap of a standard athletics track?",
+            "answer": "400"
+        },
+        {
+            "question": "In \"Charlotte's Web\", what kind of animal is Charlotte?",
+            "answer": "Spider"
+        },
+        {
+            "question": "Whose equations unified electricity, magnetism and light?",
+            "answer": "James Clerk Maxwell"
+        },
+        {
+            "question": "What is the currency of Sweden?",
+            "answer": "Krona"
+        },
+        {
+            "question": "Which ancient city was famous for its Hanging Gardens?",
+            "answer": "Babylon"
+        },
+        {
+            "question": "Which nut is used to make marzipan?",
+            "answer": "Almonds"
+        },
+        {
+            "question": "Which Australian actor played the god of thunder in the Marvel films?",
+            "answer": "Chris Hemsworth"
+        },
+        {
+            "question": "In which year was the Magna Carta sealed?",
+            "answer": "1215"
+        },
+        {
+            "question": "What is the official language of Austria?",
+            "answer": "German"
+        },
+        {
+            "question": "Which period of European cultural \"rebirth\" began in 14th-century Italy?",
+            "answer": "Renaissance"
+        },
+        {
+            "question": "Which animated sitcom features Peter and Stewie Griffin?",
+            "answer": "Family Guy"
+        },
+        {
+            "question": "Which country does the island of Corsica belong to?",
+            "answer": "France"
+        },
+        {
+            "question": "What is an angle between 90 and 180 degrees called?",
+            "answer": "Obtuse"
+        },
+        {
+            "question": "The Plough is part of which larger star pattern?",
+            "answer": "Ursa Major (accept Great Bear)"
+        },
+        {
+            "question": "Which Colombian singer is known for the song \"Hips Don't Lie\"?",
+            "answer": "Shakira"
+        },
+        {
+            "question": "Who wrote the novel \"Lord of the Flies\"?",
+            "answer": "William Golding"
+        },
+        {
+            "question": "Which company makes the PlayStation?",
+            "answer": "Sony"
+        },
+        {
+            "question": "Who was Britain's Prime Minister for most of World War II?",
+            "answer": "Winston Churchill"
+        },
+        {
+            "question": "What is the capital city of Russia?",
+            "answer": "Moscow"
+        },
+        {
+            "question": "How many points is an inner bullseye worth in darts?",
+            "answer": "50"
+        },
+        {
+            "question": "On what date is St George's Day?",
+            "answer": "23 April"
+        },
+        {
+            "question": "Cheddar cheese takes its name from a village in which English county?",
+            "answer": "Somerset"
+        },
+        {
+            "question": "What force slows down two surfaces that rub against each other?",
+            "answer": "Friction"
+        },
+        {
+            "question": "What is the name of King Arthur's sword?",
+            "answer": "Excalibur"
+        },
+        {
+            "question": "Which gas do plants absorb from the air for photosynthesis?",
+            "answer": "Carbon dioxide"
+        },
+        {
+            "question": "Who is credited with inventing the telephone?",
+            "answer": "Alexander Graham Bell"
+        },
+        {
+            "question": "Which African country has the largest population?",
+            "answer": "Nigeria"
+        },
+        {
+            "question": "What comes next in the Fibonacci sequence 1, 1, 2, 3, 5, 8?",
+            "answer": "13"
+        },
+        {
+            "question": "What is the name of the cowboy doll in \"Toy Story\"?",
+            "answer": "Woody"
+        },
+        {
+            "question": "What does a cartographer make?",
+            "answer": "Maps"
+        },
+        {
+            "question": "Which composer wrote \"The Four Seasons\"?",
+            "answer": "Antonio Vivaldi"
+        },
+        {
+            "question": "Who played David Brent in \"The Office\"?",
+            "answer": "Ricky Gervais"
+        },
+        {
+            "question": "Who led the first expedition to reach the South Pole?",
+            "answer": "Roald Amundsen"
+        },
+        {
+            "question": "Which planet has a moon named Europa?",
+            "answer": "Jupiter"
+        },
+        {
+            "question": "Which major river flows through Washington, D.C.?",
+            "answer": "Potomac"
+        },
+        {
+            "question": "In which sport is the term \"slalom\" most commonly used?",
+            "answer": "Skiing"
+        },
+        {
+            "question": "Which blood group is known as the universal donor?",
+            "answer": "O negative"
+        },
+        {
+            "question": "Who created the \"Mr. Men\" books?",
+            "answer": "Roger Hargreaves"
+        },
+        {
+            "question": "What is a baby horse called?",
+            "answer": "Foal (accept colt, filly)"
+        },
+        {
+            "question": "Which fruit is traditionally eaten with cream at Wimbledon?",
+            "answer": "Strawberries"
+        },
+        {
+            "question": "How many hours are there in a week?",
+            "answer": "168"
+        },
+        {
+            "question": "Which 2000 film features a stranded man and a volleyball called Wilson?",
+            "answer": "Cast Away"
+        },
+        {
+            "question": "What is the chemical symbol for gold?",
+            "answer": "Au"
+        },
+        {
+            "question": "Which band is known for the song \"Purple Haze\"?",
+            "answer": "The Jimi Hendrix Experience"
+        },
+        {
+            "question": "Havana is the capital of which country?",
+            "answer": "Cuba"
+        },
+        {
+            "question": "Who is the Greek god of wine?",
+            "answer": "Dionysus"
+        },
+        {
+            "question": "In which year did the Battle of Hastings occur?",
+            "answer": "1066"
+        },
+        {
+            "question": "What is the plural of \"ox\"?",
+            "answer": "Oxen"
+        },
+        {
+            "question": "Who painted the \"Mona Lisa\"?",
+            "answer": "Leonardo da Vinci"
+        },
+        {
+            "question": "Who wrote \"The Handmaid's Tale\"?",
+            "answer": "Margaret Atwood"
+        },
+        {
+            "question": "Which football club plays its home games at Anfield?",
+            "answer": "Liverpool"
+        },
+        {
+            "question": "In \"Breaking Bad\", what subject does Walter White teach?",
+            "answer": "Chemistry"
+        },
+        {
+            "question": "What is the largest mammal in the world?",
+            "answer": "Blue whale"
+        },
+        {
+            "question": "In which city would you find the Statue of Liberty?",
+            "answer": "New York City"
+        },
+        {
+            "question": "Which Polish astronomer proposed that the Earth orbits the Sun?",
+            "answer": "Nicolaus Copernicus"
+        },
+        {
+            "question": "What is 11 times 11?",
+            "answer": "121"
+        },
+        {
+            "question": "Who played Clarice Starling in \"The Silence of the Lambs\"?",
+            "answer": "Jodie Foster"
+        },
+        {
+            "question": "Which Egyptian queen was married to Mark Antony?",
+            "answer": "Cleopatra"
+        },
+        {
+            "question": "Which musical is about a masked figure who haunts the Paris Opera House?",
+            "answer": "The Phantom of the Opera"
+        },
+        {
+            "question": "What is the currency of Vietnam?",
+            "answer": "Dong"
+        },
+        {
+            "question": "Which star sign is represented by twins?",
+            "answer": "Gemini"
+        },
+        {
+            "question": "Which country is home to the Great Barrier Reef?",
+            "answer": "Australia"
+        },
+        {
+            "question": "How many black squares are there on a chessboard?",
+            "answer": "32"
+        },
+        {
+            "question": "Which animal is known as the \"Ship of the Desert\"?",
+            "answer": "Camel"
+        },
+        {
+            "question": "What is the name of Amazon's voice assistant?",
+            "answer": "Alexa"
+        },
+        {
+            "question": "According to the Gospels, in which town was Jesus born?",
+            "answer": "Bethlehem"
+        },
+        {
+            "question": "In cricket, what does LBW stand for?",
+            "answer": "Leg before wicket"
+        },
+        {
+            "question": "What is a person aged 100 or over called?",
+            "answer": "Centenarian"
+        },
+        {
+            "question": "Who directed the film \"E.T. the Extra-Terrestrial\"?",
+            "answer": "Steven Spielberg"
+        },
+        {
+            "question": "In which organ of the body is insulin produced?",
+            "answer": "Pancreas"
+        },
+        {
+            "question": "Which ship carried the Pilgrims to America in 1620?",
+            "answer": "Mayflower"
+        },
+        {
+            "question": "What number do the Roman numerals XL represent?",
+            "answer": "40"
+        },
+        {
+            "question": "In what unit is sound level measured?",
+            "answer": "Decibels"
+        },
+        {
+            "question": "Who wrote the novel \"Wuthering Heights\"?",
+            "answer": "Emily Brontë"
+        },
+        {
+            "question": "What is the capital city of Iceland?",
+            "answer": "Reykjavik"
+        },
+        {
+            "question": "Which duo is known for the song \"Wake Me Up Before You Go-Go\"?",
+            "answer": "Wham!"
+        },
+        {
+            "question": "Which bird is a symbol of peace?",
+            "answer": "Dove"
+        },
+        {
+            "question": "Which is the hottest planet in our solar system?",
+            "answer": "Venus"
+        },
+        {
+            "question": "What is the name of the frog in \"The Muppet Show\"?",
+            "answer": "Kermit"
+        },
+        {
+            "question": "Moussaka topped with béchamel sauce is a classic dish from which country?",
+            "answer": "Greece"
+        },
+        {
+            "question": "In which year did the Berlin Wall fall?",
+            "answer": "1989"
+        },
+        {
+            "question": "Which British driver won his seventh Formula One world title in 2020?",
+            "answer": "Lewis Hamilton"
+        },
+        {
+            "question": "Which river flows through Dublin?",
+            "answer": "Liffey"
+        },
+        {
+            "question": "What is the Hindu festival of lights?",
+            "answer": "Diwali"
+        },
+        {
+            "question": "Which 1939 film features the character Scarlett O'Hara?",
+            "answer": "Gone with the Wind"
+        },
+        {
+            "question": "What is a picture made of small coloured tiles called?",
+            "answer": "Mosaic"
+        },
+        {
+            "question": "How many sides does an octagon have?",
+            "answer": "8"
+        },
+        {
+            "question": "What is the name of the one-legged pirate in \"Treasure Island\"?",
+            "answer": "Long John Silver"
+        },
+        {
+            "question": "What word describes animals that are active at night?",
+            "answer": "Nocturnal"
+        },
+        {
+            "question": "What kind of animal is a salamander?",
+            "answer": "Amphibian"
+        },
+        {
+            "question": "Which rapper's real name is Marshall Mathers?",
+            "answer": "Eminem"
+        },
+        {
+            "question": "What is the name of the strait that separates Europe and Africa?",
+            "answer": "Gibraltar"
+        },
+        {
+            "question": "From which English port did the Titanic set sail on its maiden voyage?",
+            "answer": "Southampton"
+        },
+        {
+            "question": "Which city hosted the 2008 Summer Olympics?",
+            "answer": "Beijing"
+        },
+        {
+            "question": "Which Scottish soft drink is famous for its bright orange colour?",
+            "answer": "Irn-Bru"
+        },
+        {
+            "question": "In which Disney film does the mermaid Ariel appear?",
+            "answer": "The Little Mermaid"
+        },
+        {
+            "question": "What is the name of the traditional Japanese robe?",
+            "answer": "Kimono"
+        },
+        {
+            "question": "Who wrote the novel \"Les Misérables\"?",
+            "answer": "Victor Hugo"
+        },
+        {
+            "question": "Which particle in an atom has a positive charge?",
+            "answer": "Proton"
+        },
+        {
+            "question": "What is half of 250?",
+            "answer": "125"
+        },
+        {
+            "question": "Where in London are the Crown Jewels kept?",
+            "answer": "Tower of London"
+        },
+        {
+            "question": "What is the scientific name for a shooting star?",
+            "answer": "Meteor"
+        },
+        {
+            "question": "Who was known as the \"Great Emancipator\"?",
+            "answer": "Abraham Lincoln"
+        },
+        {
+            "question": "What is a female sheep called?",
+            "answer": "Ewe"
+        },
+        {
+            "question": "Which country's rugby union team is known as the All Blacks?",
+            "answer": "New Zealand"
+        },
+        {
+            "question": "Who played Maximus in \"Gladiator\"?",
+            "answer": "Russell Crowe"
+        },
+        {
+            "question": "What is the name of the three-headed dog that guards the Greek underworld?",
+            "answer": "Cerberus"
+        },
+        {
+            "question": "Which band is known for the song \"Comfortably Numb\"?",
+            "answer": "Pink Floyd"
+        },
+        {
+            "question": "In which year was the first Harry Potter book published?",
+            "answer": "1997"
+        },
+        {
+            "question": "In \"Stranger Things\", what is the name of the eerie alternate dimension?",
+            "answer": "The Upside Down"
+        },
+        {
+            "question": "What is the name of the largest ocean on Earth?",
+            "answer": "Pacific Ocean"
+        },
+        {
+            "question": "King Edward is a variety of which vegetable?",
+            "answer": "Potato"
+        },
+        {
+            "question": "Which vitamin does the body make when skin is exposed to sunlight?",
+            "answer": "Vitamin D"
+        },
+        {
+            "question": "Which Carthaginian general crossed the Alps with elephants?",
+            "answer": "Hannibal"
+        },
+        {
+            "question": "What is the currency of Norway?",
+            "answer": "Krone"
+        },
+        {
+            "question": "How many is a score?",
+            "answer": "20"
+        },
+        {
+            "question": "In which sport is the Ryder Cup contested?",
+            "answer": "Golf"
+        },
+        {
+            "question": "Which tree do conkers come from?",
+            "answer": "Horse chestnut"
+        },
+        {
+            "question": "What is the capital city of Brazil?",
+            "answer": "Brasília"
+        },
+        {
+            "question": "Which film features the line \"I see dead people\"?",
+            "answer": "The Sixth Sense"
+        },
+        {
+            "question": "Which planet is known as the \"Red Planet\"?",
+            "answer": "Mars"
+        },
+        {
+            "question": "Who wrote the novel \"Pride and Prejudice\"?",
+            "answer": "Jane Austen"
+        },
+        {
+            "question": "Which instrument did Louis Armstrong play?",
+            "answer": "Trumpet (accept cornet)"
+        },
+        {
+            "question": "Which element has the atomic number 1?",
+            "answer": "Hydrogen"
+        },
+        {
+            "question": "What is the Italian word for \"ice cream\"?",
+            "answer": "Gelato"
+        },
+        {
+            "question": "In which country are the ruins of Angkor Wat?",
+            "answer": "Cambodia"
+        },
+        {
+            "question": "Which Bletchley Park codebreaker is widely regarded as the father of theoretical computer science?",
+            "answer": "Alan Turing"
+        },
+        {
+            "question": "Who painted the \"Water Lilies\" series?",
+            "answer": "Claude Monet"
+        },
+        {
+            "question": "Which famous steeplechase is run at Aintree?",
+            "answer": "Grand National"
+        },
+        {
+            "question": "What is the name of Fred Flintstone's wife?",
+            "answer": "Wilma"
+        },
+        {
+            "question": "How many legs does an insect have?",
+            "answer": "6"
+        },
+        {
+            "question": "Who played Indiana Jones in \"Raiders of the Lost Ark\"?",
+            "answer": "Harrison Ford"
+        },
+        {
+            "question": "Which river forms the border between Texas and Mexico?",
+            "answer": "Rio Grande"
+        },
+        {
+            "question": "What is tofu made from?",
+            "answer": "Soya beans"
+        },
+        {
+            "question": "Which poet wrote \"I Wandered Lonely as a Cloud\"?",
+            "answer": "William Wordsworth"
+        },
+        {
+            "question": "Which car manufacturer's logo is four interlocking rings?",
+            "answer": "Audi"
+        },
+        {
+            "question": "In which year did World War I begin?",
+            "answer": "1914"
+        },
+        {
+            "question": "Which artist is known for the song \"Space Oddity\"?",
+            "answer": "David Bowie"
+        },
+        {
+            "question": "What name is given to the day after Christmas Day in the UK?",
+            "answer": "Boxing Day"
+        },
+        {
+            "question": "Which African country is known as the \"Rainbow Nation\"?",
+            "answer": "South Africa"
+        },
+        {
+            "question": "What was the name of the first artificial satellite, launched in 1957?",
+            "answer": "Sputnik 1"
+        },
+        {
+            "question": "What is the maximum break in snooker without a free ball?",
+            "answer": "147"
+        },
+        {
+            "question": "Which scientist is known for the theory of relativity?",
+            "answer": "Albert Einstein"
+        },
+        {
+            "question": "Who directed \"Avatar\"?",
+            "answer": "James Cameron"
+        },
+        {
+            "question": "Which baking competition takes place in a large white tent?",
+            "answer": "The Great British Bake Off"
+        },
+        {
+            "question": "What is 6 squared?",
+            "answer": "36"
+        },
+        {
+            "question": "In which city would you find the Acropolis?",
+            "answer": "Athens"
+        },
+        {
+            "question": "What does UFO stand for?",
+            "answer": "Unidentified flying object"
+        },
+        {
+            "question": "Who wrote \"The Time Machine\"?",
+            "answer": "H.G. Wells"
+        },
+        {
+            "question": "What is the largest species in the cat family?",
+            "answer": "Tiger"
+        },
+        {
+            "question": "Which fruit is also known as the Chinese gooseberry?",
+            "answer": "Kiwi fruit"
+        },
+        {
+            "question": "How many cards are there in a standard deck, not counting jokers?",
+            "answer": "52"
+        },
+        {
+            "question": "Which Roman emperor is said to have fiddled while Rome burned?",
+            "answer": "Nero"
+        },
+        {
+            "question": "Which continent has no permanent human population?",
+            "answer": "Antarctica"
+        },
+        {
+            "question": "What is the popular name for an Academy Award statuette?",
+            "answer": "Oscar"
+        },
+        {
+            "question": "Who is the Norse god of mischief?",
+            "answer": "Loki"
+        },
+        {
+            "question": "Which sport is played at the Super Bowl?",
+            "answer": "American football"
+        },
+        {
+            "question": "Which group's members were nicknamed Posh, Sporty, Scary, Baby and Ginger?",
+            "answer": "Spice Girls"
+        },
+        {
+            "question": "Which French sculptor created \"The Thinker\"?",
+            "answer": "Auguste Rodin"
+        },
+        {
+            "question": "What is the capital city of Belgium?",
+            "answer": "Brussels"
+        },
+        {
+            "question": "In which month is the winter solstice in the Northern Hemisphere?",
+            "answer": "December"
+        },
+        {
+            "question": "Which ITV quiz show pits contestants against a single \"Chaser\"?",
+            "answer": "The Chase"
+        },
+        {
+            "question": "What is a female fox called?",
+            "answer": "Vixen"
+        },
+        {
+            "question": "Which English king was known as \"the Lionheart\"?",
+            "answer": "Richard I"
+        },
+        {
+            "question": "What is the currency of Turkey?",
+            "answer": "Lira"
+        },
+        {
+            "question": "Who played the title role in the 2023 film \"Barbie\"?",
+            "answer": "Margot Robbie"
+        },
+        {
+            "question": "Which country has a red maple leaf on its flag?",
+            "answer": "Canada"
+        },
+        {
+            "question": "What does a philatelist collect?",
+            "answer": "Stamps"
+        },
+        {
+            "question": "How many degrees are there in a full circle?",
+            "answer": "360"
+        },
+        {
+            "question": "What powers Earth's weather and climate?",
+            "answer": "Sun"
+        },
+        {
+            "question": "Which dome-shaped muscle separates the chest from the abdomen?",
+            "answer": "Diaphragm"
+        },
+        {
+            "question": "Who wrote the \"Discworld\" novels?",
+            "answer": "Terry Pratchett"
+        },
+        {
+            "question": "Which spirit is the base of a Bloody Mary?",
+            "answer": "Vodka"
+        },
+        {
+            "question": "Which pharaoh is famous for his almost intact tomb discovered in 1922?",
+            "answer": "Tutankhamun"
+        },
+        {
+            "question": "What is the smallest country in the world by land area?",
+            "answer": "Vatican City"
+        },
+        {
+            "question": "In which year did the first iPhone launch?",
+            "answer": "2007"
+        },
+        {
+            "question": "In tennis, what is a serve that the receiver fails to touch called?",
+            "answer": "Ace"
+        },
+        {
+            "question": "Which Marvel superhero carries a star-spangled shield?",
+            "answer": "Captain America"
+        },
+        {
+            "question": "Which artist is known for the 2006 song \"Rehab\"?",
+            "answer": "Amy Winehouse"
+        },
+        {
+            "question": "Which Greek hero killed the Minotaur?",
+            "answer": "Theseus"
+        },
+        {
+            "question": "What is the name of the pub in \"EastEnders\"?",
+            "answer": "The Queen Vic"
+        },
+        {
+            "question": "Which bird is famous for laying its eggs in other birds' nests?",
+            "answer": "Cuckoo"
+        },
+        {
+            "question": "On which estuary does Buenos Aires stand?",
+            "answer": "Río de la Plata"
+        },
+        {
+            "question": "What does Goldilocks eat at the house of the three bears?",
+            "answer": "Porridge"
+        },
+        {
+            "question": "Which Venetian explorer famously travelled to China in the 13th century?",
+            "answer": "Marco Polo"
+        },
+        {
+            "question": "What is the Japanese art of paper folding called?",
+            "answer": "Origami"
+        },
+        {
+            "question": "Who was the second person to walk on the Moon?",
+            "answer": "Buzz Aldrin"
+        },
+        {
+            "question": "In the NATO phonetic alphabet, which word represents the letter H?",
+            "answer": "Hotel"
+        },
+        {
+            "question": "In what unit is electrical power measured?",
+            "answer": "Watts"
+        },
+        {
+            "question": "What is the Scottish name for New Year's Eve?",
+            "answer": "Hogmanay"
+        },
+        {
+            "question": "In which country is the Taj Mahal located?",
+            "answer": "India"
+        },
+        {
+            "question": "Which boxer called himself \"The Greatest\"?",
+            "answer": "Muhammad Ali"
+        },
+        {
+            "question": "How many pounds are there in a stone?",
+            "answer": "14"
+        },
+        {
+            "question": "What is the name of the Welsh dish of melted cheese on toast?",
+            "answer": "Welsh rarebit"
+        },
+        {
+            "question": "Who wrote \"War and Peace\"?",
+            "answer": "Leo Tolstoy"
+        },
+        {
+            "question": "Which French queen was executed by guillotine in 1793?",
+            "answer": "Marie Antoinette"
+        },
+        {
+            "question": "Which animals live in a sett?",
+            "answer": "Badgers"
+        },
+        {
+            "question": "Who played Trinity in \"The Matrix\"?",
+            "answer": "Carrie-Anne Moss"
+        },
+        {
+            "question": "What is the capital city of Denmark?",
+            "answer": "Copenhagen"
+        },
+        {
+            "question": "Tinky Winky, Dipsy, Laa-Laa and Po are better known as what?",
+            "answer": "Teletubbies"
+        },
+        {
+            "question": "Who is the Roman god of the sea?",
+            "answer": "Neptune"
+        },
+        {
+            "question": "Which puzzle video game involves rotating falling blocks?",
+            "answer": "Tetris"
+        },
+        {
+            "question": "What is the black centre of the eye called?",
+            "answer": "Pupil"
+        },
+        {
+            "question": "Which band is known for the song \"Africa\"?",
+            "answer": "Toto"
+        },
+        {
+            "question": "In which sport would you use a pommel horse?",
+            "answer": "Gymnastics"
+        },
+        {
+            "question": "Which doctor narrates most of Arthur Conan Doyle's detective stories?",
+            "answer": "Dr Watson"
+        },
+        {
+            "question": "What is the oldest underground railway in the world?",
+            "answer": "London Underground"
+        },
+        {
+            "question": "Which element has the chemical symbol Na?",
+            "answer": "Sodium"
+        },
+        {
+            "question": "In which year did the UK switch to decimal currency?",
+            "answer": "1971"
+        },
+        {
+            "question": "What is an icy space body with a glowing tail called?",
+            "answer": "Comet"
+        },
+        {
+            "question": "Which 2003 Pixar film features a family of clownfish?",
+            "answer": "Finding Nemo"
+        },
+        {
+            "question": "What is the British term for a mid-morning snack?",
+            "answer": "Elevenses"
+        },
+        {
+            "question": "What does the French phrase \"déjà vu\" literally mean?",
+            "answer": "Already seen"
+        },
+        {
+            "question": "How many sides do two squares and a triangle have altogether?",
+            "answer": "11"
+        },
+        {
+            "question": "In which country are the ruins of Machu Picchu?",
+            "answer": "Peru"
+        },
+        {
+            "question": "Who wrote \"The Shining\"?",
+            "answer": "Stephen King"
+        },
+        {
+            "question": "What is the name of the stand an artist uses to hold a canvas?",
+            "answer": "Easel"
+        },
+        {
+            "question": "Who led the Norman conquest of England?",
+            "answer": "William the Conqueror (accept William I)"
+        },
+        {
+            "question": "In \"The Twelve Days of Christmas\", what is given on the first day?",
+            "answer": "A partridge in a pear tree"
+        },
+        {
+            "question": "Which swimmer has won the most Olympic gold medals?",
+            "answer": "Michael Phelps"
+        },
+        {
+            "question": "What is the name of the first book in the Bible?",
+            "answer": "Genesis"
+        },
+        {
+            "question": "Which US state is known as the \"Lone Star State\"?",
+            "answer": "Texas"
+        },
+        {
+            "question": "Who directed the film \"Good Will Hunting\"?",
+            "answer": "Gus Van Sant"
+        },
+        {
+            "question": "What is a male duck called?",
+            "answer": "Drake"
+        },
+        {
+            "question": "Who played Mr. Bean?",
+            "answer": "Rowan Atkinson"
+        },
+        {
+            "question": "Who wrote \"The Great Gatsby\"?",
+            "answer": "F. Scott Fitzgerald"
+        },
+        {
+            "question": "What is the chemical formula for carbon dioxide?",
+            "answer": "CO2"
+        },
+        {
+            "question": "To which Mediterranean island was Napoleon exiled in 1814?",
+            "answer": "Elba"
+        },
+        {
+            "question": "What type of word is \"quickly\"?",
+            "answer": "Adverb"
+        },
+        {
+            "question": "How many planets are there in our solar system?",
+            "answer": "8"
+        },
+        {
+            "question": "Which wedding anniversary is celebrated after 25 years?",
+            "answer": "Silver"
+        },
+        {
+            "question": "What is the main ingredient in risotto?",
+            "answer": "Rice"
+        },
+        {
+            "question": "Which company makes Galaxy smartphones?",
+            "answer": "Samsung"
+        },
+        {
+            "question": "On which river does Lisbon stand?",
+            "answer": "Tagus (accept Tejo)"
+        },
+        {
+            "question": "Which Norwegian band is known for the song \"Take On Me\"?",
+            "answer": "a-ha"
+        },
+        {
+            "question": "Which Shakespeare play contains the line \"To be, or not to be\"?",
+            "answer": "Hamlet"
+        },
+        {
+            "question": "What is the smallest prime number?",
+            "answer": "2"
+        },
+        {
+            "question": "Which organs filter the blood to make urine?",
+            "answer": "Kidneys"
+        },
+        {
+            "question": "Who was caught guarding the gunpowder beneath Parliament in 1605?",
+            "answer": "Guy Fawkes"
+        },
+        {
+            "question": "Which Disney film features a genie in a magic lamp?",
+            "answer": "Aladdin"
+        },
+        {
+            "question": "Which Greek hero's only weak spot was his heel?",
+            "answer": "Achilles"
+        },
+        {
+            "question": "Which country gave the Statue of Liberty to the USA?",
+            "answer": "France"
+        },
+        {
+            "question": "What is the most commonly used letter in the English language?",
+            "answer": "E"
+        },
+        {
+            "question": "In \"Only Fools and Horses\", what is Del Boy's surname?",
+            "answer": "Trotter"
+        },
+        {
+            "question": "How many players does a netball team have on court?",
+            "answer": "7"
+        },
+        {
+            "question": "Who wrote the novel \"Ulysses\"?",
+            "answer": "James Joyce"
+        },
+        {
+            "question": "What is the hot centre of the Earth called?",
+            "answer": "Core"
+        },
+        {
+            "question": "Which Beatle was known as \"the quiet one\"?",
+            "answer": "George Harrison"
+        },
+        {
+            "question": "Which lizard is famous for changing colour?",
+            "answer": "Chameleon"
+        },
+        {
+            "question": "In which year did the Cuban Missile Crisis occur?",
+            "answer": "1962"
+        },
+        {
+            "question": "What is the capital city of Iraq?",
+            "answer": "Baghdad"
+        },
+        {
+            "question": "Who played Sarah Connor in \"Terminator 2\"?",
+            "answer": "Linda Hamilton"
+        },
+        {
+            "question": "What do Americans call a courgette?",
+            "answer": "Zucchini"
+        },
+        {
+            "question": "Who painted \"The Persistence of Memory\", with its melting clocks?",
+            "answer": "Salvador Dalí"
+        },
+        {
+            "question": "What is 7 times 8?",
+            "answer": "56"
+        },
+        {
+            "question": "Which space telescope was carried into orbit by the Space Shuttle Discovery in 1990?",
+            "answer": "Hubble Space Telescope"
+        },
+        {
+            "question": "In \"Winnie-the-Pooh\", what kind of animal is Eeyore?",
+            "answer": "Donkey"
+        },
+        {
+            "question": "What is the largest country in the world by area?",
+            "answer": "Russia"
+        },
+        {
+            "question": "In which sport is the Stanley Cup awarded?",
+            "answer": "Ice hockey"
+        },
+        {
+            "question": "Which brass instrument uses a slide to change pitch?",
+            "answer": "Trombone"
+        },
+        {
+            "question": "Which Roman emperor's wall runs across northern England?",
+            "answer": "Hadrian"
+        },
+        {
+            "question": "What is the currency of Egypt?",
+            "answer": "Egyptian pound"
+        },
+        {
+            "question": "What does RAF stand for?",
+            "answer": "Royal Air Force"
+        },
+        {
+            "question": "Which speedy bird is always chased by Wile E. Coyote?",
+            "answer": "Road Runner"
+        },
+        {
+            "question": "Which gas is used to make party balloons float?",
+            "answer": "Helium"
+        },
+        {
+            "question": "What is the national flower of Scotland?",
+            "answer": "Thistle"
+        },
+        {
+            "question": "Who flew too close to the sun on wings made of feathers and wax?",
+            "answer": "Icarus"
+        },
+        {
+            "question": "In which board game might you find Colonel Mustard and Professor Plum?",
+            "answer": "Cluedo"
+        },
+        {
+            "question": "Who wrote \"The Da Vinci Code\"?",
+            "answer": "Dan Brown"
+        },
+        {
+            "question": "Which country is known as the \"Emerald Isle\"?",
+            "answer": "Ireland"
+        },
+        {
+            "question": "What is the name of the British dish of sausages baked in batter?",
+            "answer": "Toad in the hole"
+        },
+        {
+            "question": "Which car manufacturer makes the Mustang?",
+            "answer": "Ford"
+        },
+        {
+            "question": "Which band is known for the song \"Sweet Child O' Mine\"?",
+            "answer": "Guns N' Roses"
+        },
+        {
+            "question": "How many minutes are there in three and a half hours?",
+            "answer": "210"
+        },
+        {
+            "question": "Which Premier League club is nicknamed \"The Red Devils\"?",
+            "answer": "Manchester United"
+        },
+        {
+            "question": "What is the largest moon of Saturn?",
+            "answer": "Titan"
+        },
+        {
+            "question": "Who founded the Mongol Empire?",
+            "answer": "Genghis Khan"
+        },
+        {
+            "question": "In which mountain range is Mount Everest?",
+            "answer": "Himalayas"
+        },
+        {
+            "question": "What is a female horse called?",
+            "answer": "Mare"
+        },
+        {
+            "question": "Who played Dorothy in the 1939 film \"The Wizard of Oz\"?",
+            "answer": "Judy Garland"
+        },
+        {
+            "question": "Which hobbit sets out to destroy the One Ring?",
+            "answer": "Frodo Baggins"
+        },
+        {
+            "question": "What is the name of the wide-brimmed Mexican hat?",
+            "answer": "Sombrero"
+        },
+        {
+            "question": "Which part of the body is affected by conjunctivitis?",
+            "answer": "Eye"
+        },
+        {
+            "question": "What is a word formed from the initial letters of other words called?",
+            "answer": "Acronym"
+        },
+        {
+            "question": "Which long-running BBC children's show awards badges to its viewers?",
+            "answer": "Blue Peter"
+        },
+        {
+            "question": "What is the name of the great bell inside London's Elizabeth Tower?",
+            "answer": "Big Ben"
+        },
+        {
+            "question": "Which composer wrote the ballet \"The Nutcracker\"?",
+            "answer": "Tchaikovsky"
+        },
+        {
+            "question": "Which scientist proposed the theory of evolution by natural selection?",
+            "answer": "Charles Darwin"
+        },
+        {
+            "question": "In which year did World War II end?",
+            "answer": "1945"
+        },
+        {
+            "question": "Which pasta is shaped like a bow tie?",
+            "answer": "Farfalle"
+        },
+        {
+            "question": "Who is the Norse god of thunder?",
+            "answer": "Thor"
+        },
+        {
+            "question": "What is the capital city of Thailand?",
+            "answer": "Bangkok"
+        },
+        {
+            "question": "Who directed the film \"Inception\"?",
+            "answer": "Christopher Nolan"
+        },
+        {
+            "question": "Which ancient Greek poet is credited with \"The Odyssey\"?",
+            "answer": "Homer"
+        },
+        {
+            "question": "What is the fastest land animal?",
+            "answer": "Cheetah"
+        },
+        {
+            "question": "Which singer is known as the \"King of Rock and Roll\"?",
+            "answer": "Elvis Presley"
+        },
+        {
+            "question": "What is one of the 88 official star patterns in the night sky called?",
+            "answer": "Constellation"
+        },
+        {
+            "question": "How many sides does a decagon have?",
+            "answer": "10"
+        },
+        {
+            "question": "Which country was formerly known as Persia?",
+            "answer": "Iran"
+        },
+        {
+            "question": "What is the fear of spiders called?",
+            "answer": "Arachnophobia"
+        },
+        {
+            "question": "Which US president was assassinated in Dallas in 1963?",
+            "answer": "John F. Kennedy"
+        },
+        {
+            "question": "Which video-sharing website was bought by Google in 2006?",
+            "answer": "YouTube"
+        },
+        {
+            "question": "Which sport follows the Queensberry Rules?",
+            "answer": "Boxing"
+        },
+        {
+            "question": "What is the name of the coffee shop in \"Friends\"?",
+            "answer": "Central Perk"
+        },
+        {
+            "question": "Who played Tony Stark in the \"Iron Man\" films?",
+            "answer": "Robert Downey Jr."
+        },
+        {
+            "question": "Which river flows through Budapest?",
+            "answer": "Danube"
+        },
+        {
+            "question": "Who wrote the novel \"One Hundred Years of Solitude\"?",
+            "answer": "Gabriel García Márquez"
+        },
+        {
+            "question": "What is the currency of South Africa?",
+            "answer": "Rand"
+        },
+        {
+            "question": "What colour is a polar bear's skin?",
+            "answer": "Black"
+        },
+        {
+            "question": "Which Spanish fried-dough sticks are often dipped in hot chocolate?",
+            "answer": "Churros"
+        },
+        {
+            "question": "Who was the first woman to win a Nobel Prize?",
+            "answer": "Marie Curie"
+        },
+        {
+            "question": "What is the chemical symbol for lead?",
+            "answer": "Pb"
+        },
+        {
+            "question": "Which Scottish duo is known for the song \"I'm Gonna Be (500 Miles)\"?",
+            "answer": "The Proclaimers"
+        },
+        {
+            "question": "Which English city is known as the \"Steel City\"?",
+            "answer": "Sheffield"
+        },
+        {
+            "question": "What does a cobbler repair?",
+            "answer": "Shoes"
+        },
+        {
+            "question": "What is 71 minus 22?",
+            "answer": "49"
+        },
+        {
+            "question": "In which film did Patrick Swayze play dance teacher Johnny Castle?",
+            "answer": "Dirty Dancing"
+        },
+        {
+            "question": "Which disease of sailors was prevented by eating citrus fruit?",
+            "answer": "Scurvy"
+        },
+        {
+            "question": "Which book features an orphan called Sophie and a giant who catches dreams?",
+            "answer": "The BFG"
+        },
+        {
+            "question": "What is the largest planet in our solar system?",
+            "answer": "Jupiter"
+        },
+        {
+            "question": "In which country are the ruins of Chichen Itza?",
+            "answer": "Mexico"
+        },
+        {
+            "question": "Who is the patron saint of Wales?",
+            "answer": "St David"
+        },
+        {
+            "question": "Which queen of the Iceni led a revolt against the Romans?",
+            "answer": "Boudicca"
+        },
+        {
+            "question": "What is a baby swan called?",
+            "answer": "Cygnet"
+        },
+        {
+            "question": "Which American tennis player won 23 Grand Slam singles titles?",
+            "answer": "Serena Williams"
+        },
+        {
+            "question": "Which vegetable gives Popeye his strength?",
+            "answer": "Spinach"
+        },
+        {
+            "question": "What is the most famous temple on the Acropolis in Athens?",
+            "answer": "Parthenon"
+        },
+        {
+            "question": "Which pop artist is famous for his paintings of Campbell's soup cans?",
+            "answer": "Andy Warhol"
+        },
+        {
+            "question": "Which Swedish retailer is famous for its flat-pack furniture?",
+            "answer": "IKEA"
+        },
+        {
+            "question": "Which 1975 film is about a great white shark terrorising a seaside town?",
+            "answer": "Jaws"
+        },
+        {
+            "question": "What is the French word for \"red\"?",
+            "answer": "Rouge"
+        },
+        {
+            "question": "Who wrote \"Murder on the Orient Express\"?",
+            "answer": "Agatha Christie"
+        },
+        {
+            "question": "In what unit is electric current measured?",
+            "answer": "Amperes"
+        },
+        {
+            "question": "How many is a gross?",
+            "answer": "144"
+        },
+        {
+            "question": "What is the capital city of Australia?",
+            "answer": "Canberra"
+        },
+        {
+            "question": "In which franchise would you find a yellow creature called Pikachu?",
+            "answer": "Pokémon"
+        },
+        {
+            "question": "Which British king abdicated in 1936?",
+            "answer": "Edward VIII"
+        },
+        {
+            "question": "Which spirit is the base of a mojito?",
+            "answer": "Rum"
+        },
+        {
+            "question": "In golf, what is a score of one under par called?",
+            "answer": "Birdie"
+        },
+        {
+            "question": "What is the smallest breed of dog?",
+            "answer": "Chihuahua"
+        },
+        {
+            "question": "Which band is known for the song \"Don't Stop Believin'\"?",
+            "answer": "Journey"
+        },
+        {
+            "question": "The island of Bali is part of which country?",
+            "answer": "Indonesia"
+        },
+        {
+            "question": "Which musical film tells the story of the von Trapp family?",
+            "answer": "The Sound of Music"
+        },
+        {
+            "question": "What is the name of the wizarding school in the \"Harry Potter\" series?",
+            "answer": "Hogwarts"
+        },
+        {
+            "question": "In \"Doctor Who\", which metallic enemies shout \"Exterminate!\"?",
+            "answer": "Daleks"
+        },
+        {
+            "question": "What does GMT stand for?",
+            "answer": "Greenwich Mean Time"
+        },
+        {
+            "question": "What is a Russian astronaut called?",
+            "answer": "Cosmonaut"
+        },
+        {
+            "question": "Which US state is known as the \"Golden State\"?",
+            "answer": "California"
+        },
+        {
+            "question": "In which year did the UK vote to leave the European Union?",
+            "answer": "2016"
+        },
+        {
+            "question": "What is the holiest city in Islam?",
+            "answer": "Mecca"
+        },
+        {
+            "question": "What process makes a puddle dry up in the sun?",
+            "answer": "Evaporation"
+        },
+        {
+            "question": "Which blood vessels carry blood away from the heart?",
+            "answer": "Arteries"
+        },
+        {
+            "question": "Which sportswear brand has a \"swoosh\" logo?",
+            "answer": "Nike"
+        },
+        {
+            "question": "What is the name of the desert that covers much of northern Africa?",
+            "answer": "Sahara"
+        },
+        {
+            "question": "The Fosbury Flop is a technique used in which athletics event?",
+            "answer": "High jump"
+        },
+        {
+            "question": "How many strings does a standard guitar have?",
+            "answer": "6"
+        },
+        {
+            "question": "Who wrote \"Black Beauty\"?",
+            "answer": "Anna Sewell"
+        },
+        {
+            "question": "What is the currency of India?",
+            "answer": "Rupee"
+        },
+        {
+            "question": "Who played Katniss Everdeen in \"The Hunger Games\" films?",
+            "answer": "Jennifer Lawrence"
+        },
+        {
+            "question": "What name is given to animals that eat only plants?",
+            "answer": "Herbivores"
+        },
+        {
+            "question": "Which river flows through Amsterdam?",
+            "answer": "Amstel"
+        },
+        {
+            "question": "What is the star sign of someone born on Christmas Day?",
+            "answer": "Capricorn"
+        },
+        {
+            "question": "Which 1980s TV show featured a talking car named KITT?",
+            "answer": "Knight Rider"
+        },
+        {
+            "question": "Which Japanese city was hit by the first atomic bomb used in war?",
+            "answer": "Hiroshima"
+        },
+        {
+            "question": "Which art movement did Renoir and Degas belong to?",
+            "answer": "Impressionism"
+        },
+        {
+            "question": "What is the main ingredient of satay sauce?",
+            "answer": "Peanuts"
+        },
+        {
+            "question": "What gas makes up about 78% of Earth's atmosphere?",
+            "answer": "Nitrogen"
+        },
+        {
+            "question": "Which country is the smallest in South America by land area?",
+            "answer": "Suriname"
+        },
+        {
+            "question": "What is a person from Newcastle commonly called?",
+            "answer": "Geordie"
+        },
+        {
+            "question": "In which Dickens novel does the Artful Dodger appear?",
+            "answer": "Oliver Twist"
+        },
+        {
+            "question": "What is the name of Disney's flying elephant?",
+            "answer": "Dumbo"
+        },
+        {
+            "question": "The asteroid belt lies between which two planets?",
+            "answer": "Mars and Jupiter"
+        },
+        {
+            "question": "How many rings are there on the Olympic flag?",
+            "answer": "5"
+        },
+        {
+            "question": "Who led the Bolshevik Revolution in 1917?",
+            "answer": "Vladimir Lenin"
+        },
+        {
+            "question": "What is the Roman numeral for 50?",
+            "answer": "L"
+        },
+        {
+            "question": "Which Scottish loch is said to be home to a monster nicknamed Nessie?",
+            "answer": "Loch Ness"
+        },
+        {
+            "question": "Which artist is known for the 2014 song \"Shake It Off\"?",
+            "answer": "Taylor Swift"
+        },
+        {
+            "question": "Who is known as the \"Father of the Computer\"?",
+            "answer": "Charles Babbage"
+        },
+        {
+            "question": "What is the name of the van used by Scooby-Doo and his friends?",
+            "answer": "Mystery Machine"
+        },
+        {
+            "question": "Which animal is famous for building dams across rivers?",
+            "answer": "Beaver"
+        },
+        {
+            "question": "Who wrote the play \"The Crucible\"?",
+            "answer": "Arthur Miller"
+        },
+        {
+            "question": "Who directed the film \"Pulp Fiction\"?",
+            "answer": "Quentin Tarantino"
+        },
+        {
+            "question": "What is the capital city of Norway?",
+            "answer": "Oslo"
+        },
+        {
+            "question": "In which year did the Great Fire of London take place?",
+            "answer": "1666"
+        },
+        {
+            "question": "What kind of energy does a moving object have?",
+            "answer": "Kinetic energy"
+        },
+        {
+            "question": "Paella is a traditional dish from which country?",
+            "answer": "Spain"
+        },
+        {
+            "question": "Which number puzzle involves filling a 9-by-9 grid with digits?",
+            "answer": "Sudoku"
+        },
+        {
+            "question": "What is the name of the longest bone in the human body?",
+            "answer": "Femur"
+        },
+        {
+            "question": "Which Greek god, with winged sandals, is the messenger of the gods?",
+            "answer": "Hermes"
+        },
+        {
+            "question": "Which language has the most native speakers in the world?",
+            "answer": "Mandarin Chinese"
+        },
+        {
+            "question": "In which sport is the term \"offside\" most commonly used?",
+            "answer": "Football"
+        },
+        {
+            "question": "What is the name of the largest desert in southern Africa?",
+            "answer": "Kalahari"
+        },
+        {
+            "question": "How many ounces are there in a pound?",
+            "answer": "16"
+        },
+        {
+            "question": "Who played James Bond in \"Skyfall\"?",
+            "answer": "Daniel Craig"
+        },
+        {
+            "question": "What is a group of geese on the ground called?",
+            "answer": "Gaggle"
+        },
+        {
+            "question": "Which music genre is Bob Marley famous for?",
+            "answer": "Reggae"
+        },
+        {
+            "question": "Which ITV soap is set in a village in the Yorkshire Dales?",
+            "answer": "Emmerdale"
+        },
+        {
+            "question": "Whose arrest in 1955 sparked the Montgomery bus boycott?",
+            "answer": "Rosa Parks"
+        },
+        {
+            "question": "What is the pH of pure water?",
+            "answer": "7"
+        },
+        {
+            "question": "In which city is the Eiffel Tower located?",
+            "answer": "Paris"
+        },
+        {
+            "question": "Who painted \"Girl with a Pearl Earring\"?",
+            "answer": "Johannes Vermeer"
+        },
+        {
+            "question": "What is it called when the Moon blocks out the Sun?",
+            "answer": "Solar eclipse"
+        },
+        {
+            "question": "Which Italian dessert's name means \"pick me up\"?",
+            "answer": "Tiramisu"
+        },
+        {
+            "question": "Breaking which household item is said to bring seven years of bad luck?",
+            "answer": "Mirror"
+        },
+        {
+            "question": "What is the currency of South Korea?",
+            "answer": "Won"
+        },
+        {
+            "question": "Who wrote \"The Lion, the Witch and the Wardrobe\"?",
+            "answer": "C.S. Lewis"
+        },
+        {
+            "question": "Which 1978 film features the T-Birds and the Pink Ladies?",
+            "answer": "Grease"
+        },
+        {
+            "question": "Which country is known as the \"Land of the Long White Cloud\"?",
+            "answer": "New Zealand"
+        },
+        {
+            "question": "What is the largest species of dolphin?",
+            "answer": "Orca"
+        },
+        {
+            "question": "Which English king agreed to the Magna Carta?",
+            "answer": "King John"
+        },
+        {
+            "question": "Who led the Israelites out of Egypt?",
+            "answer": "Moses"
+        },
+        {
+            "question": "How many red balls are used in snooker?",
+            "answer": "15"
+        },
+        {
+            "question": "Which band is known for the song \"Back in Black\"?",
+            "answer": "AC/DC"
+        },
+        {
+            "question": "What is the German word for \"thank you\"?",
+            "answer": "Danke"
+        },
+        {
+            "question": "Which quiz show, hosted by Anne Robinson, saw players vote each other off?",
+            "answer": "The Weakest Link"
+        },
+        {
+            "question": "What does a Geiger counter detect?",
+            "answer": "Radiation"
+        },
+        {
+            "question": "What is 9 times 7?",
+            "answer": "63"
+        },
+        {
+            "question": "Which fast-food chain was founded by Colonel Sanders?",
+            "answer": "KFC"
+        },
+        {
+            "question": "What is the capital city of Jamaica?",
+            "answer": "Kingston"
+        },
+        {
+            "question": "Which yellow spice gives many curries their colour?",
+            "answer": "Turmeric"
+        },
+        {
+            "question": "What is a 14-line poem called?",
+            "answer": "Sonnet"
+        },
+        {
+            "question": "Who played the title role in \"The Terminator\"?",
+            "answer": "Arnold Schwarzenegger"
+        },
+        {
+            "question": "What is the national animal of Scotland?",
+            "answer": "Unicorn"
+        },
+        {
+            "question": "In which year did the American Civil War end?",
+            "answer": "1865"
+        },
+        {
+            "question": "Who was the first woman in space?",
+            "answer": "Valentina Tereshkova"
+        },
+        {
+            "question": "In which country are the ruins of Knossos?",
+            "answer": "Greece"
+        },
+        {
+            "question": "Who is the Roman goddess of love?",
+            "answer": "Venus"
+        },
+        {
+            "question": "What is the highest score possible with three darts?",
+            "answer": "180"
+        },
+        {
+            "question": "Which naturalist presented \"Blue Planet\"?",
+            "answer": "David Attenborough"
+        },
+        {
+            "question": "What do bees collect from flowers to make honey?",
+            "answer": "Nectar"
+        },
+        {
+            "question": "What does GPS stand for?",
+            "answer": "Global Positioning System"
+        },
+        {
+            "question": "Who wrote the novel \"A Clockwork Orange\"?",
+            "answer": "Anthony Burgess"
+        },
+        {
+            "question": "What is the medical name for the windpipe?",
+            "answer": "Trachea"
+        },
+        {
+            "question": "In which Pixar film does an old man fly his house away using balloons?",
+            "answer": "Up"
+        },
+        {
+            "question": "Which element has the chemical symbol Ca?",
+            "answer": "Calcium"
+        },
+        {
+            "question": "On which river does Liverpool stand?",
+            "answer": "Mersey"
+        },
+        {
+            "question": "Prunes are dried versions of which fruit?",
+            "answer": "Plums"
+        },
+        {
+            "question": "How many edges does a cube have?",
+            "answer": "12"
+        },
+        {
+            "question": "What is the only mammal capable of true flight?",
+            "answer": "Bat"
+        },
+        {
+            "question": "Which architect designed the Sagrada Família in Barcelona?",
+            "answer": "Antoni Gaudí"
+        },
+        {
+            "question": "Who was known as the \"Sun King\"?",
+            "answer": "Louis XIV"
+        },
+        {
+            "question": "In cricket, what is a score of zero called?",
+            "answer": "Duck"
+        },
+        {
+            "question": "What is the name of the fictional continent ruled from the Iron Throne?",
+            "answer": "Westeros"
+        },
+        {
+            "question": "In which country is the city of Marrakesh?",
+            "answer": "Morocco"
+        },
+        {
+            "question": "In chess, which piece can only move diagonally?",
+            "answer": "Bishop"
+        },
+        {
+            "question": "Which artist is known for the song \"Like a Prayer\"?",
+            "answer": "Madonna"
+        },
+        {
+            "question": "What is the currency of Japan?",
+            "answer": "Yen"
+        },
+        {
+            "question": "Which wedding anniversary is celebrated after 60 years?",
+            "answer": "Diamond"
+        },
+        {
+            "question": "In Norse mythology, which hall receives warriors slain in battle?",
+            "answer": "Valhalla"
+        },
+        {
+            "question": "What is a baby goose called?",
+            "answer": "Gosling"
+        },
+        {
+            "question": "Which explorer captained HMS Endeavour on its voyage to Australia in 1770?",
+            "answer": "James Cook"
+        },
+        {
+            "question": "Who played Forrest Gump in the 1994 film?",
+            "answer": "Tom Hanks"
+        },
+        {
+            "question": "What is the largest island in the world?",
+            "answer": "Greenland"
+        },
+        {
+            "question": "Which cheese is traditionally used on a pizza Margherita?",
+            "answer": "Mozzarella"
+        },
+        {
+            "question": "In which sport do Oxford and Cambridge compete in the Boat Race?",
+            "answer": "Rowing"
+        },
+        {
+            "question": "Who wrote the novel \"1984\"?",
+            "answer": "George Orwell"
+        },
+        {
+            "question": "What is the last letter of the Greek alphabet?",
+            "answer": "Omega"
+        },
+        {
+            "question": "How many seconds are there in an hour?",
+            "answer": "3,600"
+        },
+        {
+            "question": "Which cartoon character lives in a pineapple under the sea?",
+            "answer": "SpongeBob SquarePants"
+        },
+        {
+            "question": "Which rocket company did Elon Musk found in 2002?",
+            "answer": "SpaceX"
+        },
+        {
+            "question": "What is the capital city of Turkey?",
+            "answer": "Ankara"
+        },
+        {
+            "question": "Which equine animal is known for its black and white stripes?",
+            "answer": "Zebra"
+        },
+        {
+            "question": "Which boy band was Robbie Williams a member of?",
+            "answer": "Take That"
+        },
+        {
+            "question": "Which metal is a liquid at room temperature?",
+            "answer": "Mercury"
+        },
+        {
+            "question": "What is the name of Han Solo's spaceship?",
+            "answer": "Millennium Falcon"
+        },
+        {
+            "question": "In which year did the Titanic sink?",
+            "answer": "1912"
+        },
+        {
+            "question": "Which country's rugby union team is known as the Springboks?",
+            "answer": "South Africa"
+        },
+        {
+            "question": "What was Twitter renamed in 2023?",
+            "answer": "X"
+        },
+        {
+            "question": "What is the coloured part of the eye called?",
+            "answer": "Iris"
+        },
+        {
+            "question": "In \"The Jungle Book\", what kind of animal is Baloo?",
+            "answer": "Bear"
+        },
+        {
+            "question": "Which US state is known as the \"Empire State\"?",
+            "answer": "New York"
+        },
+        {
+            "question": "Which leavened Indian flatbread is traditionally baked in a tandoor?",
+            "answer": "Naan"
+        },
+        {
+            "question": "What is the sum of the first three prime numbers?",
+            "answer": "10"
+        },
+        {
+            "question": "What green pigment do plants use to capture sunlight?",
+            "answer": "Chlorophyll"
+        },
+        {
+            "question": "Who directed the film \"La La Land\"?",
+            "answer": "Damien Chazelle"
+        },
+        {
+            "question": "In which BBC show do entrepreneurs pitch business ideas to wealthy investors?",
+            "answer": "Dragons' Den"
+        },
+        {
+            "question": "Who was the first person to run a mile in under four minutes?",
+            "answer": "Roger Bannister"
+        },
+        {
+            "question": "What is the plural of \"sheep\"?",
+            "answer": "Sheep"
+        },
+        {
+            "question": "In which city would you find the Colosseum?",
+            "answer": "Rome"
+        },
+        {
+            "question": "Which musical features the song \"Memory\"?",
+            "answer": "Cats"
+        },
+        {
+            "question": "Which British commander defeated Napoleon at Waterloo?",
+            "answer": "Duke of Wellington"
+        },
+        {
+            "question": "How many chambers does the human heart have?",
+            "answer": "4"
+        },
+        {
+            "question": "What is the common name for nitrous oxide?",
+            "answer": "Laughing gas"
+        },
+        {
+            "question": "Who wrote the novel \"Frankenstein\"?",
+            "answer": "Mary Shelley"
+        },
+        {
+            "question": "A light year is a measure of what?",
+            "answer": "Distance"
+        },
+        {
+            "question": "What is Batman's real name?",
+            "answer": "Bruce Wayne"
+        },
+        {
+            "question": "In which mountain range is the Matterhorn?",
+            "answer": "Alps"
+        },
+        {
+            "question": "Which alcoholic drink is made from fermented honey?",
+            "answer": "Mead"
+        },
+        {
+            "question": "Which country hosted the 2016 Summer Olympics?",
+            "answer": "Brazil"
+        },
+        {
+            "question": "What is the largest species of penguin?",
+            "answer": "Emperor penguin"
+        },
+        {
+            "question": "On what date is Burns Night?",
+            "answer": "25 January"
+        },
+        {
+            "question": "Who is the king of the Greek gods?",
+            "answer": "Zeus"
+        },
+        {
+            "question": "What name is given to the worldwide economic slump of the 1930s?",
+            "answer": "Great Depression"
+        },
+        {
+            "question": "What is a triangle with three equal sides called?",
+            "answer": "Equilateral"
+        },
+        {
+            "question": "Which US city is known as the \"Windy City\"?",
+            "answer": "Chicago"
+        },
+        {
+            "question": "Who played Michael Corleone in \"The Godfather\"?",
+            "answer": "Al Pacino"
+        },
+        {
+            "question": "What is the name of the Spanish waiter in \"Fawlty Towers\"?",
+            "answer": "Manuel"
+        },
+        {
+            "question": "In which Shakespeare play does the moneylender Shylock appear?",
+            "answer": "The Merchant of Venice"
+        },
+        {
+            "question": "Which band released the album \"Abbey Road\"?",
+            "answer": "The Beatles"
+        },
+        {
+            "question": "Who painted \"The Scream\"?",
+            "answer": "Edvard Munch"
+        },
+        {
+            "question": "What is the currency of Thailand?",
+            "answer": "Baht"
+        },
+        {
+            "question": "How many colours are traditionally said to make up a rainbow?",
+            "answer": "7"
+        },
+        {
+            "question": "Which Japanese dish is made of vinegared rice with raw fish or vegetables?",
+            "answer": "Sushi"
+        },
+        {
+            "question": "Which country won the FIFA World Cup in 1966?",
+            "answer": "England"
+        },
+        {
+            "question": "Which 1997 film stars Will Smith and Tommy Lee Jones as alien-hunting agents?",
+            "answer": "Men in Black"
+        },
+        {
+            "question": "What is the most expensive property on a UK Monopoly board?",
+            "answer": "Mayfair"
+        },
+        {
+            "question": "Which scientist is known for the laws of planetary motion?",
+            "answer": "Johannes Kepler"
+        },
+        {
+            "question": "What does NHS stand for?",
+            "answer": "National Health Service"
+        },
+        {
+            "question": "In which year did Christopher Columbus first reach the Americas?",
+            "answer": "1492"
+        },
+        {
+            "question": "Who wrote \"The Tale of Peter Rabbit\"?",
+            "answer": "Beatrix Potter"
+        },
+        {
+            "question": "What is the capital city of the United Arab Emirates?",
+            "answer": "Abu Dhabi"
+        },
+        {
+            "question": "Under which plant is it traditional to kiss at Christmas?",
+            "answer": "Mistletoe"
+        },
+        {
+            "question": "Who is the Egyptian god of the sun?",
+            "answer": "Ra (accept Re)"
+        },
+        {
+            "question": "Which type of doctor specialises in skin?",
+            "answer": "Dermatologist"
+        },
+        {
+            "question": "Who founded Amazon?",
+            "answer": "Jeff Bezos"
+        },
+        {
+            "question": "What kind of animal is Pumbaa, Simba's friend in the Disney film?",
+            "answer": "Warthog"
+        },
+        {
+            "question": "What is the name of Wallace's dog?",
+            "answer": "Gromit"
+        },
+        {
+            "question": "Which river flows through Warsaw?",
+            "answer": "Vistula"
+        },
+        {
+            "question": "In which sport is the term \"deuce\" used?",
+            "answer": "Tennis (accept table tennis)"
+        },
+        {
+            "question": "Who was known as the \"Iron Chancellor\"?",
+            "answer": "Otto von Bismarck"
+        },
+        {
+            "question": "Apart from sugar, what is the main ingredient of meringue?",
+            "answer": "Egg whites"
+        },
+        {
+            "question": "What is the name of the grey wizard in \"The Lord of the Rings\"?",
+            "answer": "Gandalf"
+        },
+        {
+            "question": "How many days are there in a leap year?",
+            "answer": "366"
+        },
+        {
+            "question": "Which artist is known for the song \"Rolling in the Deep\"?",
+            "answer": "Adele"
+        },
+        {
+            "question": "What is a group of crows called?",
+            "answer": "Murder"
+        },
+        {
+            "question": "Which volcano destroyed the Roman town of Pompeii?",
+            "answer": "Mount Vesuvius"
+        },
+        {
+            "question": "Which country is known for the dance called the tango?",
+            "answer": "Argentina (accept Uruguay)"
+        },
+        {
+            "question": "What is James Bond's code number?",
+            "answer": "007"
+        },
+        {
+            "question": "What does the French word \"pain\" mean in English?",
+            "answer": "Bread"
+        },
+        {
+            "question": "Who led the Soviet Union during World War II?",
+            "answer": "Joseph Stalin"
+        },
+        {
+            "question": "What is the name of the winged horse of Greek mythology?",
+            "answer": "Pegasus"
         }
     ]
 }

@@ -303,14 +303,15 @@
 
 /* ---------- splash: big screen or remote? ----------
    index.html's first script adds .choosing to <html> every time the page opens (unless ?display). The splash sits
-   outside #stage, so it sizes itself to the screen (it must work on a phone held upright too). */
+   outside #stage, so it sizes itself to the screen (it must work on a phone held upright too). While it is up,
+   nothing else on the page shows or takes a tap: not the game, a dialog, a toast, the countdown or an effect. */
 .splash{ display:none; }
 html.choosing .splash{
   position:fixed; inset:0; z-index:10002; display:flex; overflow-y:auto;
   padding:calc(env(safe-area-inset-top, 0px) + 24px) calc(env(safe-area-inset-right, 0px) + 16px)
           calc(env(safe-area-inset-bottom, 0px) + 24px) calc(env(safe-area-inset-left, 0px) + 16px);
 }
-html.choosing #app{ visibility:hidden; }
+html.choosing body > :not(.splash){ visibility:hidden; }
 .splash-inner{ width:100%; max-width:760px; margin:auto; text-align:center; animation:fadeIn .35s ease; }
 .splash-title{ font-size:clamp(2.6rem, 9vw, 4.6rem); }
 .splash-sub{ margin:14px 0 22px; color:var(--muted); font-size:1.05rem; font-weight:600; }
