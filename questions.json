@@ -753,7 +753,7 @@
             "answer": "Tea"
         },
         {
-            "question": "Who painted \"Starry Night\"?",
+            "question": "Who painted \"The Starry Night\" in 1889?",
             "answer": "Vincent van Gogh"
         },
         {
@@ -3009,8 +3009,8 @@
             "answer": "Eye"
         },
         {
-            "question": "What is a word formed from the initial letters of other words called?",
-            "answer": "Acronym"
+            "question": "What is a word formed from the first letters of other words called?",
+            "answer": "Acronym (accept initialism)"
         },
         {
             "question": "Which long-running BBC children's show awards badges to its viewers?",
